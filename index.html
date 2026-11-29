@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mikel Rosenthal Portfolio</title>
 <meta name="description" content="Senior Product Design and Design Systems Architect">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F0C0A'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-style='italic' font-size='38' fill='%23EF7A5E' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111315'/%3E%3Ctext x='32' y='45' font-family='Helvetica,Arial,sans-serif' font-weight='300' font-size='38' fill='%2300A1DE' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mikel Rosenthal Portfolio">
 <meta property="og:description" content="Senior Product Design and Design Systems Architect">
@@ -34,7 +34,7 @@
   --ink-3:    #202428;
   --cream:    #EDEDE8;
   --cream-70: rgba(237,237,232,.72);
-  --cream-45: rgba(237,237,232,.45);
+  --cream-45: rgba(237,237,232,.52);
   --cream-25: rgba(237,237,232,.25);
   --coral:    #00A1DE;
   --pink:     #3DBE6A;
@@ -132,10 +132,10 @@ body{animation:pagefade .5s ease-out both}
 .nav.is-scrolled{background:rgba(17,19,21,.72);backdrop-filter:blur(14px);padding:14px clamp(20px,4vw,56px);border-bottom:1px solid var(--line)}
 .nav-name{font-family:var(--serif);font-size:17px;font-weight:500;letter-spacing:.02em;display:flex;flex-direction:column;gap:5px}
 .nav-name em{font-style:italic;color:var(--coral)}
-.nav-tag{font-family:var(--sans);font-weight:300;font-size:8.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--cream-45);white-space:nowrap}
+.nav-tag{font-family:var(--sans);font-weight:400;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--cream-45);white-space:nowrap}
 .nav-name em{display:inline}
 .nav-name .nm{display:block}
-@media(max-width:480px){.nav-tag{white-space:normal;max-width:150px;line-height:1.5}}
+@media(max-width:480px){.nav-tag{white-space:normal;max-width:200px;line-height:1.5;letter-spacing:.12em}}
 .nav-links{display:flex;gap:clamp(16px,2.4vw,34px);align-items:center}
 .nav-links a{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--cream-70);transition:color .3s;position:relative}
 .nav-links a:hover{color:var(--cream)}
@@ -195,7 +195,7 @@ body[data-hero="gif"] .hero-bg .hero-gif{display:block}
 }
 .hero-sub p{max-width:44ch;font-size:clamp(14px,1.15vw,17px);color:var(--cream-70)}
 .hero-sub p b{color:var(--cream);font-weight:400}
-.hero-scroll{display:flex;flex-direction:column;align-items:center;gap:10px;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--cream-45);white-space:nowrap}
+.hero-scroll{display:flex;flex-direction:column;align-items:center;gap:10px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--cream-45);white-space:nowrap}
 .hero-scroll .wire{width:1px;height:56px;background:var(--cream-25);position:relative;overflow:hidden}
 .hero-scroll .wire::after{content:"";position:absolute;top:-40%;left:0;width:100%;height:40%;background:var(--coral);animation:drip 2.2s var(--ease) infinite}
 @keyframes drip{to{top:110%}}
@@ -218,12 +218,12 @@ body[data-hero="gif"] .hero-bg .hero-gif{display:block}
 }
 .sec-tag .no{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--coral)}
 .sec-tag::after{content:"";flex:1;height:1px;background:var(--line);transform-origin:left}
-.light .sec-tag{color:rgba(17,19,21,.5)}
+.light .sec-tag{color:rgba(17,19,21,.65)}
 .light .sec-tag::after{background:var(--line-ink)}
 
 
 /* ---- manifesto ---- */
-.light{background:var(--cream);color:var(--ink)}
+.light{background:var(--cream);color:var(--ink);--coral:#006A94}
 .light ::selection{background:var(--ink);color:var(--cream)}
 .mani-grid{display:grid;grid-template-columns:1fr;gap:clamp(40px,6vw,90px)}
 @media(min-width:960px){.mani-grid{grid-template-columns:1.35fr 1fr}}
@@ -340,7 +340,7 @@ body[data-hero="gif"] .hero-bg .hero-gif{display:block}
 .sys-cap{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-top:16px}
 .sys-cap b{font-family:var(--serif);font-weight:400;font-size:clamp(19px,1.9vw,26px);color:var(--cream)}
 .sys-cap b em{font-style:italic;color:var(--coral)}
-.sys-cap span{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--cream-45);text-align:right}
+.sys-cap span{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--cream-45);text-align:right}
 
 
 /* ---- featured carousel ---- */
@@ -350,7 +350,7 @@ body[data-hero="gif"] .hero-bg .hero-gif{display:block}
 .sys-card.wide{grid-column:1/-1}
 .feat-link{display:inline-block;margin-top:14px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--coral);white-space:nowrap}
 .feat-link:hover{color:var(--cream)}
-.sys-cap .cta{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--coral);white-space:nowrap}
+.sys-cap .cta{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--coral);white-space:nowrap}
 .casefile{
   position:fixed;inset:0;z-index:1500;display:none;overflow-y:auto;
   background:rgba(17,19,21,.97);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
@@ -471,7 +471,7 @@ body.cf-lock{overflow:hidden}
 .stat:hover::after{opacity:1}
 .stat .n{font-family:var(--serif);font-weight:300;font-size:clamp(40px,4.6vw,72px);line-height:1;letter-spacing:-.02em}
 .stat .n i{font-style:italic;color:var(--coral)}
-.stat .lbl{margin-top:14px;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--cream-45)}
+.stat .lbl{margin-top:14px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--cream-45)}
 .awards{display:grid;gap:0;margin-top:clamp(60px,9vh,110px);grid-template-columns:1fr}
 @media(min-width:900px){.awards{grid-template-columns:repeat(3,1fr);gap:clamp(24px,3vw,48px)}}
 .award{border-top:1px solid var(--line);padding:26px 0 8px;display:flex;flex-direction:column;gap:10px}
@@ -491,7 +491,7 @@ body.cf-lock{overflow:hidden}
 .proc-card .k{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--coral)}
 .proc-card b{font-family:var(--serif);font-weight:400;font-size:clamp(22px,2vw,28px);line-height:1.12}
 .proc-card p{font-size:15px;line-height:1.55;color:var(--cream-70);flex:1}
-.proc-card .cta{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--coral)}
+.proc-card .cta{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--coral)}
 @media (min-width:960px){.proc-more-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){.proc-card{transition:none}.proc-card:hover{transform:none}}
 .proc-list{border-top:1px solid var(--line)}
@@ -534,7 +534,7 @@ body.cf-lock{overflow:hidden}
 @media(min-width:960px){.tier{grid-template-columns:auto 1.1fr 1.6fr auto;gap:clamp(28px,4vw,70px);align-items:baseline}}
 .tier .t-no{font-family:var(--serif);font-style:italic;font-size:18px;color:var(--coral);width:40px}
 .tier h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3.2vw,46px);line-height:1.02;letter-spacing:-.01em}
-.tier h3 span{display:block;font-size:12px;font-family:var(--sans);letter-spacing:.24em;text-transform:uppercase;color:rgba(17,19,21,.5);margin-top:12px;font-weight:400}
+.tier h3 span{display:block;font-size:12px;font-family:var(--sans);letter-spacing:.24em;text-transform:uppercase;color:rgba(17,19,21,.7);margin-top:12px;font-weight:400}
 .tier p{font-size:15px;color:rgba(17,19,21,.7);max-width:52ch}
 .tier p b{font-weight:500;color:var(--ink)}
 .tier-cta{
@@ -566,7 +566,7 @@ body.cf-lock{overflow:hidden}
 .gif-cell img,.gif-cell video{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
 .gif-cell:hover img,.gif-cell:hover video{transform:scale(1.05)}
 .gif-cell figcaption{
-  position:absolute;left:10px;bottom:10px;font-size:9px;letter-spacing:.22em;text-transform:uppercase;
+  position:absolute;left:10px;bottom:10px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;
   color:var(--cream);background:rgba(17,19,21,.78);padding:6px 10px;border-radius:2px;
 }
 
@@ -602,7 +602,7 @@ body.cf-lock{overflow:hidden}
 .prac-side p{font-size:clamp(15px,1.2vw,18px);color:rgba(17,19,21,.72);max-width:46ch}
 .prac-side p b{font-weight:500;color:var(--ink)}
 .chips{display:flex;flex-wrap:wrap;gap:10px}
-.chips span{font-size:10px;letter-spacing:.2em;text-transform:uppercase;border:1px solid rgba(17,19,21,.28);border-radius:99px;padding:8px 14px;color:rgba(17,19,21,.75)}
+.chips span{font-size:11px;letter-spacing:.2em;text-transform:uppercase;border:1px solid rgba(17,19,21,.28);border-radius:99px;padding:8px 14px;color:rgba(17,19,21,.75)}
 .cv{border-top:1px solid var(--line-ink)}
 .cv-row{
   display:grid;grid-template-columns:minmax(220px,.9fr) 1.6fr auto;gap:clamp(16px,3vw,44px);align-items:baseline;
@@ -613,9 +613,9 @@ body.cf-lock{overflow:hidden}
 .cv-row::before{content:"";position:absolute;left:0;top:50%;width:0;height:1px;background:var(--coral);transition:width .5s var(--ease)}
 .cv-row:hover::before{width:clamp(4px,1.2vw,16px)}
 .cv-row .co{font-family:var(--serif);font-weight:400;font-size:clamp(20px,2.2vw,31px);line-height:1.1}
-.cv-row .co small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--coral);margin-top:7px;font-weight:400}
+.cv-row .co small{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--coral);margin-top:7px;font-weight:400}
 .cv-row .role{font-size:13px;color:rgba(17,19,21,.68);max-width:58ch}
-.cv-row .yr{font-size:11px;letter-spacing:.2em;color:rgba(17,19,21,.45);white-space:nowrap}
+.cv-row .yr{font-size:11px;letter-spacing:.2em;color:rgba(17,19,21,.7);white-space:nowrap}
 @media(max-width:760px){.cv-row{grid-template-columns:1fr;gap:6px}}
 .range{display:grid;grid-template-columns:1fr;gap:clamp(14px,1.8vw,24px);margin-top:clamp(50px,8vh,100px)}
 @media(min-width:700px){.range{grid-template-columns:repeat(2,1fr)}}
@@ -626,8 +626,8 @@ body.cf-lock{overflow:hidden}
   transition:background .45s,color .45s,transform .45s var(--ease),border-color .45s;
 }
 .range-card:hover{background:var(--ink);color:var(--cream);border-color:var(--ink);transform:translateY(-4px)}
-.range-card h4{font-family:var(--serif);font-weight:400;font-size:clamp(19px,1.8vw,25px)}
-.range-card h4 i{font-style:italic;color:var(--coral);margin-right:8px;font-family:var(--serif);font-weight:300}
+.range-card h3{font-family:var(--serif);font-weight:400;font-size:clamp(19px,1.8vw,25px)}
+.range-card h3 i{font-style:italic;color:var(--coral);margin-right:8px;font-family:var(--serif);font-weight:300}
 .range-card p{font-size:13.5px;color:rgba(17,19,21,.68);line-height:1.55;transition:color .45s}
 .range-card:hover p{color:var(--cream-70)}
 .prac-foot{
@@ -666,7 +666,7 @@ body.cf-lock{overflow:hidden}
   linear-gradient(rgba(6,6,6,.2) 0%, transparent 35%, rgba(6,6,6,.85) 100%)}
 .otherside .pbk-scrim::after{content:"";position:absolute;inset:0;mix-blend-mode:overlay;
   background:linear-gradient(135deg, rgba(232,81,42,.22) 0%, transparent 42%, rgba(123,141,184,.16) 100%)}
-.otherside .sec-tag{z-index:2;color:rgba(240,240,240,.45)}
+.otherside .sec-tag{z-index:2;color:rgba(240,240,240,.55)}
 .otherside .sec-tag .no{color:var(--pbk-orange)}
 .otherside .sec-tag::after{background:rgba(240,240,240,.14)}
 .otherside .pbk-banner{position:relative;z-index:2;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:clamp(20px,3vw,48px);width:100%}
@@ -677,7 +677,7 @@ body.cf-lock{overflow:hidden}
 .pbk-mark .pm-3{color:var(--pbk-slate)}
 .pbk-sub{font-size:clamp(9px,.86vw,11px);letter-spacing:.38em;text-transform:uppercase;color:rgba(240,240,240,.6)}
 .pbk-chips{display:flex;flex-wrap:wrap;gap:8px}
-.pbk-chips span{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:rgba(240,240,240,.52);border:1px solid rgba(240,240,240,.18);padding:7px 12px;border-radius:2px}
+.pbk-chips span{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:rgba(240,240,240,.52);border:1px solid rgba(240,240,240,.18);padding:7px 12px;border-radius:2px}
 .btn-pbk{
   display:inline-flex;align-items:center;gap:18px;
   font-family:var(--serif);font-style:italic;font-size:clamp(19px,2vw,28px);color:var(--pbk-cream);
@@ -733,7 +733,7 @@ body.cf-lock{overflow:hidden}
 .btn-mail .arr{font-style:normal;transition:transform .4s var(--ease)}
 .btn-mail:hover .arr{transform:translateX(6px)}
 .final-links{display:flex;flex-wrap:wrap;gap:clamp(18px,2.6vw,36px);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--cream-70)}
-.final-links a{position:relative;transition:color .3s}
+.final-links a{position:relative;transition:color .3s;display:inline-block;padding:10px 0}
 .final-links a:hover{color:var(--coral)}
 .footer{
   position:relative;z-index:2;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
@@ -782,7 +782,7 @@ h1,h2,h3{font-weight:500;letter-spacing:-.015em}.hero h1{font-weight:600}
 .pline.drawn li:nth-child(2){transition-delay:.18s}.pline.drawn li:nth-child(3){transition-delay:.36s}
 .pline.drawn li:nth-child(4){transition-delay:.54s}.pline.drawn li:nth-child(5){transition-delay:.72s}
 .pline button{display:flex;flex-direction:column;align-items:center;gap:10px;min-width:28px;min-height:28px;padding:0;border:0;background:none;
-  color:var(--cream-45);font:400 10.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;cursor:pointer;transition:color .3s}
+  color:var(--cream-45);font:400 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;cursor:pointer;transition:color .3s}
 .pline li:first-child button{align-items:flex-start}.pline li:last-child button{align-items:flex-end}
 .pline .pd{width:28px;height:28px;display:grid;place-items:center}
 .pline .pd::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 1px rgba(237,237,232,.4);
@@ -791,7 +791,7 @@ h1,h2,h3{font-weight:500;letter-spacing:-.015em}.hero h1{font-weight:600}
 .pline li.active .pd::before{transform:scale(1.6);background:var(--coral);box-shadow:0 0 0 1px var(--coral),0 0 0 6px rgba(0,161,222,.16)}
 .pline li.active button,.pline button:hover{color:var(--cream)}
 .pline button:focus-visible{outline:2px solid var(--coral);outline-offset:4px;border-radius:4px}
-@media (max-width:600px){.pline .pl-lab{font-size:9px;letter-spacing:.12em}}
+@media (max-width:600px){.pline .pl-lab{font-size:11px;letter-spacing:.06em}}
 @media (prefers-reduced-motion:reduce){
   .wayline,.wayline *,.pline,.pline *{transition:none!important}
   .pline-track{transform:scaleX(1)}.pline li{opacity:1;transform:none}
@@ -813,7 +813,7 @@ h1,h2,h3{font-weight:500;letter-spacing:-.015em}.hero h1{font-weight:600}
   color:rgba(240,240,240,.86)!important}
 .pbk-voice{font-family:'EB Garamond',Georgia,serif;font-style:italic;font-size:clamp(18px,1.5vw,21px);color:rgba(240,240,240,.78);
   margin:14px 0 18px}
-.pbk-chips span{font-family:'Space Mono',monospace;font-size:9px!important;letter-spacing:.18em!important;padding:6px 14px!important;
+.pbk-chips span{font-family:'Space Mono',monospace;font-size:11px!important;letter-spacing:.14em!important;padding:6px 14px!important;
   border-radius:0!important;color:rgba(240,240,240,.62)!important}
 .btn-pbk{font-family:'Space Mono',monospace!important;font-style:normal!important;font-size:11px!important;letter-spacing:.18em;
   text-transform:uppercase;border-radius:2px!important;padding:16px 22px!important;gap:14px!important}
@@ -829,6 +829,17 @@ h1,h2,h3{font-weight:500;letter-spacing:-.015em}.hero h1{font-weight:600}
 .work-intro h2{font-family:var(--serif);font-weight:300;font-size:clamp(34px,4.6vw,72px);line-height:1.04}
 .work-intro h2 em{font-style:italic;color:var(--coral)}
 .work-intro .head p{margin-top:18px;font-size:13px;color:var(--cream-45);max-width:44ch}
+
+/* live systems row (design systems section) and the process guide line */
+.live-sys{margin-top:clamp(64px,10vh,120px)}
+.live-sys .proc-card{min-height:230px}
+@media (min-width:960px){.live-sys .proc-more-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1280px){.live-sys .proc-more-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.proc-guide{margin-top:clamp(40px,6vh,72px);max-width:60ch;font-size:clamp(16px,1.3vw,19px);line-height:1.6;color:var(--cream-70)}
+.proc-guide a{color:var(--coral);white-space:nowrap;border-bottom:1px solid currentColor;padding-bottom:2px;transition:color .3s}
+.proc-guide a:hover{color:var(--cream)}
+/* contrast on cream */
+.light .prac-head h2 em,.cv-row .co small{color:#006A94}
 </style>
 <script src="ASSETS/nav-back.js"></script>
 </head>
@@ -844,9 +855,9 @@ h1,h2,h3{font-weight:500;letter-spacing:-.015em}.hero h1{font-weight:600}
 <nav class="nav" id="nav">
   <a class="nav-name" href="#top" data-magnetic><span class="nav-tag">Product Design · Visual Design · Design Systems</span></a>
   <div class="nav-links">
-    <a href="#index">Work</a>
-    <a href="#proof">Proof</a>
+    <a href="#systems">Work</a>
     <a href="#process">Process</a>
+    <a href="#proof">Proof</a>
     <a href="#practice">Practice</a>
     <a href="#archive">Motion</a>
     <a href="ASSETS/Mikel_Rosenthal_Resume_2026.pdf" download>Resume</a>
@@ -928,6 +939,35 @@ h1,h2,h3{font-weight:500;letter-spacing:-.015em}.hero h1{font-weight:600}
       <div class="frame"><img src="ASSETS/design-systems/card-tucm.jpg" alt="TransUnion TUCM DS, 2017 to 2018: first global system for credit view and full responsive symbol coverage, beside the SCVD guide cover and color pages" loading="lazy" width="1800" height="1012"></div>
       <figcaption class="sys-cap"><b>TransUnion <em>TUCM</em></b><span>Design System · Credit &amp; Finance · 2017–2018<br><span class="cta">Case file →</span></span></figcaption>
     </figure>
+  </div>
+  <div class="proc-more live-sys">
+    <h3>Live systems. <em>Open them and click around.</em></h3>
+    <div class="proc-more-grid">
+      <a class="proc-card" href="northstar/">
+        <span class="k">NorthStar · docs site</span>
+        <b>NorthStar documentation</b>
+        <p>Components, tokens, patterns and dashboards for the NorthStar design system.</p>
+        <span class="cta">Open the docs&nbsp;→</span>
+      </a>
+      <a class="proc-card" href="https://pathfinder-docs.vercel.app" target="_blank" rel="noopener">
+        <span class="k">Pathfinder · docs site</span>
+        <b>Pathfinder documentation</b>
+        <p>The Pathfinder design system site: foundations, components and changelog.</p>
+        <span class="cta">Open the docs&nbsp;↗</span>
+      </a>
+      <a class="proc-card" href="https://pathfinder-storybook-three.vercel.app" target="_blank" rel="noopener">
+        <span class="k">Pathfinder · Storybook</span>
+        <b>Pathfinder components in code</b>
+        <p>Pathfinder's coded components and their states, in Storybook.</p>
+        <span class="cta">Open Storybook&nbsp;↗</span>
+      </a>
+      <a class="proc-card" href="https://fiber-case-study.vercel.app" target="_blank" rel="noopener">
+        <span class="k">BCBS FIBER · interactive</span>
+        <b>FIBER enrollment flow</b>
+        <p>A simulated BCBS enrollment flow built from FIBER patterns, with the case study around it.</p>
+        <span class="cta">Open the flow&nbsp;↗</span>
+      </a>
+    </div>
   </div>
 </section>
 
@@ -1024,32 +1064,7 @@ h1,h2,h3{font-weight:500;letter-spacing:-.015em}.hero h1{font-weight:600}
       </div></div>
     </div>
   </div>
-  <div class="proc-more">
-    <div class="proc-more-head">
-      <p class="proc-more-eyebrow">Process documents</p>
-      <h3>The process is written down. <em>Here are the documents.</em></h3>
-    </div>
-    <div class="proc-more-grid">
-      <a class="proc-card" href="process/index.html">
-        <span class="k">i. The method</span>
-        <b>Process guide</b>
-        <p>Working agreements, weekly schedule and handoff checklist. Also available as slides.</p>
-        <span class="cta">Read the method →</span>
-      </a>
-      <a class="proc-card" href="process/skill-library.html">
-        <span class="k">ii. The skill library</span>
-        <b>Skill library</b>
-        <p>Nine written procedures, from project brief to developer handoff.</p>
-        <span class="cta">Open the library →</span>
-      </a>
-      <a class="proc-card" href="process/pathfinder-case-study.html">
-        <span class="k">iii. The audit</span>
-        <b>Pathfinder audit</b>
-        <p>Pathfinder checked against its own documentation. Five findings.</p>
-        <span class="cta">Read the audit →</span>
-      </a>
-    </div>
-  </div>
+  <p class="proc-guide">The full method, with working agreements, a weekly schedule and a handoff checklist, is written up as a guide. <a href="process/index.html">Read the process guide&nbsp;→</a></p>
 </section>
 
 <!-- 04 · PROOF -->
@@ -1144,12 +1159,12 @@ h1,h2,h3{font-weight:500;letter-spacing:-.015em}.hero h1{font-weight:600}
   </div>
 
   <div class="range">
-    <div class="range-card reveal"><h4><i>a.</i>Figma</h4><p>Design systems and screens, using variables and modes.</p></div>
-    <div class="range-card reveal"><h4><i>b.</i>AI</h4><p>Prototypes, front-end code and documentation.</p></div>
-    <div class="range-card reveal"><h4><i>c.</i>CX</h4><p>Finding and fixing usability problems.</p></div>
-    <div class="range-card reveal"><h4><i>d.</i>Brand</h4><p>Brand identity applied to product interfaces.</p></div>
-    <div class="range-card reveal"><h4><i>e.</i>Platforms</h4><p>Slack, Jira, Confluence, GitHub, Notion, Miro.</p></div>
-    <div class="range-card reveal"><h4><i>f.</i>Fluxus</h4><p>Video, animation, music, sound and projection mapping.</p></div>
+    <div class="range-card reveal"><h3><i>a.</i>Figma</h3><p>Design systems and screens, using variables and modes.</p></div>
+    <div class="range-card reveal"><h3><i>b.</i>AI</h3><p>Prototypes, front-end code and documentation.</p></div>
+    <div class="range-card reveal"><h3><i>c.</i>CX</h3><p>Finding and fixing usability problems.</p></div>
+    <div class="range-card reveal"><h3><i>d.</i>Brand</h3><p>Brand identity applied to product interfaces.</p></div>
+    <div class="range-card reveal"><h3><i>e.</i>Platforms</h3><p>Slack, Jira, Confluence, GitHub, Notion, Miro.</p></div>
+    <div class="range-card reveal"><h3><i>f.</i>Fluxus</h3><p>Video, animation, music, sound and projection mapping.</p></div>
   </div>
 
   <div class="prac-foot reveal">

@@ -8,3 +8,7 @@ intel.html
 
 # Reference material — never deploy
 _reference/
+
+# Internal tools, never deploy
+hero-preview.html
+LAB.html
