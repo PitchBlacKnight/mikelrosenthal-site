@@ -1,224 +1,50 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mikel Rosenthal · Resume 2026</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Space+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --cream:#f2ecdf; --ink:#221e1a; --ink-80:rgba(34,30,26,.84); --ink-60:rgba(34,30,26,.6);
-    --muted:#8d8478; --coral:#e56a4d; --rule:rgba(34,30,26,.18); --rule-soft:rgba(34,30,26,.12);
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html,body{background:var(--cream);color:var(--ink);
-    -webkit-print-color-adjust:exact;print-color-adjust:exact;}
-  body{font-family:'Space Grotesk',sans-serif;font-weight:300;font-size:10.2pt;line-height:1.55;
-    -webkit-font-smoothing:antialiased;}
-  .page{max-width:7.35in;margin:0 auto;padding:0.62in 0.15in;}
-  a{color:inherit;text-decoration:none;}
-
-  /* ── Header ── */
-  .eyebrow{font-size:8pt;font-weight:400;letter-spacing:.24em;text-transform:uppercase;
-    color:var(--ink-60);display:flex;align-items:center;gap:14px;}
-  .eyebrow::before{content:"";width:30px;height:1px;background:var(--coral);}
-  .name{font-family:'Fraunces',Georgia,serif;font-weight:300;font-size:37pt;line-height:1.05;
-    letter-spacing:-0.01em;margin:14px 0 10px;}
-  .name em{font-style:italic;color:var(--coral);font-weight:400;}
-  .role{font-size:8.6pt;font-weight:400;letter-spacing:.04em;text-transform:uppercase;
-    color:var(--ink-60);margin-bottom:16px;}
-  .contact{font-size:9pt;color:var(--ink-80);}
-  .contact a{color:var(--coral);}
-  .contact .sep{color:var(--rule);margin:0 8px;}
-
-  /* ── Section heads ── */
-  .sec-head{display:flex;align-items:baseline;gap:14px;margin:30px 0 16px;}
-  .sec-num{font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:11pt;color:var(--coral);}
-  .sec-name{font-size:9pt;font-weight:400;letter-spacing:.26em;text-transform:uppercase;color:var(--ink);}
-  .sec-head::after{content:"";flex:1;height:1px;background:var(--rule);transform:translateY(-3px);}
-
-  .summary{font-size:10.4pt;line-height:1.6;color:var(--ink-80);}
-  .summary b{color:var(--ink);font-weight:400;}
-  .summary .tag{font-family:'Fraunces',serif;font-style:italic;color:var(--coral);}
-
-  /* ── Experience ── */
-  .job{margin-bottom:17px;break-inside:avoid;page-break-inside:avoid;}
-  .job-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;}
-  .job-co{font-family:'Fraunces',serif;font-weight:400;font-size:12.6pt;letter-spacing:.005em;}
-  .job-co .jrole{font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:10.6pt;
-    color:var(--coral);margin-left:7px;}
-  .job-date{font-size:7.8pt;font-weight:400;letter-spacing:.14em;text-transform:uppercase;
-    color:var(--muted);white-space:nowrap;}
-  .job-meta{font-size:7.8pt;font-weight:400;letter-spacing:.14em;text-transform:uppercase;
-    color:var(--muted);margin:2px 0 6px;}
-  .job-sum{color:var(--ink-80);margin-bottom:5px;font-size:10.1pt;}
-  .job ul{list-style:none;}
-  .job li{position:relative;padding-left:17px;margin-bottom:3px;font-size:9.9pt;
-    line-height:1.48;color:var(--ink-80);}
-  .job li::before{content:"–";position:absolute;left:0;color:var(--coral);}
-
-  /* ── Skills ── */
-  .skills{font-size:10.2pt;line-height:1.8;color:var(--ink-80);}
-  .skills b{color:var(--ink);font-weight:400;}
-
-  /* ── Awards / Edu ── */
-  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px 48px;}
-  .item{font-size:10.1pt;color:var(--ink-80);margin-bottom:6px;break-inside:avoid;}
-  .item b{font-family:'Fraunces',serif;font-weight:400;color:var(--ink);font-size:10.6pt;}
-  .item .meta{display:block;font-size:7.6pt;font-weight:400;letter-spacing:.13em;
-    text-transform:uppercase;color:var(--muted);margin-top:1px;}
-
-  /* ── Footer ── */
-  .footer{margin-top:30px;padding-top:13px;border-top:1px solid var(--rule-soft);
-    font-size:8pt;font-weight:400;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-80);}
-  .footer-links{display:flex;justify-content:space-between;margin-bottom:9px;}
-  .footer .lab{color:var(--coral);margin-right:10px;}
-  .footer .copy{color:var(--muted);}
-
-  @page{size:8.5in 31.2in;margin:0;}
-  @media print{.page{padding:0.62in 0.7in;max-width:none;}}
-</style>
-</head>
-<body>
-<div class="page">
-  <header>
-    <div class="eyebrow">Mikel Rosenthal · Portfolio 2026 · MikelRosenthal.com</div>
-    <h1 class="name">Mikel <em>Rosenthal</em></h1>
-    <div class="role">Senior Product Designer · Visual Craft · Design Systems · iOS · Android · Web</div>
-    <div class="contact">
-      mikelrosenthal@me.com<span class="sep">·</span>+1 (773) 490-6923<span class="sep">·</span>Chicago Heights, IL (Remote, US)<span class="sep">·</span><a href="https://www.linkedin.com/in/mikel-rosenthal-5b85b17">LinkedIn</a><span class="sep">·</span><a href="https://www.mikelrosenthal.com">mikelrosenthal.com</a>
-    </div>
-  </header>
-
-  <div class="sec-head"><span class="sec-num">I.</span><span class="sec-name">Summary</span></div>
-  <p class="summary">A product designer focused on visual craft: 23 years of typography, spacing, color, motion, and the interaction details most teams never get to. Deep history in regulated healthcare and enterprise products, as a core contributor to <b>GE Healthcare's</b> Edison Design System (2020 Red Dot for Interface Design) and the builder of <b>Blue Cross Blue Shield's</b> FIBER system. Five design systems built, plus contributions inside mature systems at GE and Verizon, so any system feels familiar and the attention goes to the work inside it. Designs and builds in production code with AI help: Claude Code for prototypes and front end, Figma Make for quick clickable concepts, and agent workflows for multi-step production and documentation. Every craft decision stays with a person. Accessibility (WCAG) is built in from the start. Principal Designer at <b>PBK Studio</b>.</p>
-
-  <div class="sec-head"><span class="sec-num">II.</span><span class="sec-name">Experience</span></div>
-
-  <div class="job">
-    <div class="job-top"><div class="job-co">PBK Studio<span class="jrole">Principal Designer</span></div><div class="job-date">Dec 2025 – Present</div></div>
-    <div class="job-meta">Design Systems · Product · Brand · Web · Motion · Voice · AI-Native Workflows · Design Engineering</div>
-    <p class="job-sum">Independent multidisciplinary studio designing composable design systems, AI-augmented product experiences, generative brand identity, and original music/voice work for enterprise and consumer clients.</p>
-    <ul>
-      <li>Engagements span enterprise design systems (healthcare, fintech, insurance), real estate microsites, brand identity, and responsive web.</li>
-      <li>Deliverables ship with governance, accessibility, and developer handoff built in. Figma-first, with clear documentation and contribution patterns.</li>
-      <li>Original music released as PitchBlacKnight; SAG-eligible voice performance for commercial, narrative, and sonic branding.</li>
-    </ul>
-  </div>
-
-  <div class="job">
-    <div class="job-top"><div class="job-co">Verizon<span class="jrole">Senior Design System Designer II</span></div><div class="job-date">Nov 2025</div></div>
-    <div class="job-meta">Short-Term Contract via Insight Global · Fully Remote</div>
-    <p class="job-sum">Scoped contract on Verizon's post-rebrand enterprise design system: designed and delivered components with full states and accessibility on the system's tokens and variables, handed off complete. A month of scope, shipped in the first week.</p>
-  </div>
-
-  <div class="job">
-    <div class="job-top"><div class="job-co">The Bettering Company<span class="jrole">Brand Designer</span></div><div class="job-date">Sep 2024 – Aug 2025</div></div>
-    <div class="job-meta">Freelance · Remote / Chicago, IL</div>
-    <p class="job-sum">Built a new brand identity and lightweight design system, translating the company's core values into a cohesive visual language and shipping-ready guidelines.</p>
-    <ul>
-      <li>Generated and refined a wide range of logo concepts, exploring form, symbolism, and narrative to capture the brand's mission.</li>
-      <li>Established brand guidelines and flexible foundations for consistent application across digital and physical touchpoints.</li>
-    </ul>
-  </div>
-
-  <div class="job">
-    <div class="job-top"><div class="job-co">Avant<span class="jrole">Lead UX Designer</span></div><div class="job-date">May 2021 – Aug 2024</div></div>
-    <div class="job-meta">Full-Time · Hybrid / Chicago, IL</div>
-    <p class="job-sum">Led design and development of Avant's Pathfinder Design System and a marketing design library spanning product and brand.</p>
-    <ul>
-      <li>Defined the visual language and component architecture that kept multi-platform work consistent.</li>
-      <li>Designed dense, data-heavy advisor tooling in a dark-themed product UI; partnered with engineering on reusable Figma libraries and themeable variants.</li>
-      <li>Introduced a brand/marketing design library that kept material consistent for 350+ Trusted Advisors.</li>
-    </ul>
-  </div>
-
-  <div class="job">
-    <div class="job-top"><div class="job-co">GE Healthcare<span class="jrole">Senior UX/UI Product Designer, Design Systems</span></div><div class="job-date">Sep 2020 – Feb 2021</div></div>
-    <div class="job-meta">Contract via Translucent Innovation Consulting · Hybrid / Chicago, IL</div>
-    <p class="job-sum">Core contributor to the award-winning Edison Design System: designed and evangelized modules as part of the team behind a foundation unifying 40+ regulated clinical and enterprise healthcare products.</p>
-    <ul>
-      <li>Developed scalable Figma component libraries and UX documentation adopted across diverse clinical product teams and device surfaces.</li>
-      <li>Core contributor to Edison, the system that won the 2020 Red Dot Award, Fast Company Innovation by Design, and dmi:DVA Award for Interface Design.</li>
-      <li>Partnered with accessibility and compliance teams to ensure usability across regulated healthcare environments.</li>
-    </ul>
-  </div>
-
-  <div class="job">
-    <div class="job-top"><div class="job-co">SurePeople<span class="jrole">Lead UX/UI Designer</span></div><div class="job-date">Jun 2020 – Sep 2020</div></div>
-    <div class="job-meta">Freelance · Remote / Chicago, IL</div>
-    <p class="job-sum">Led UX and visual design of the PRISM psychometric platform, translating complex behavioral data into clear, human-readable visualization.</p>
-    <ul>
-      <li>Defined interaction models, visual hierarchy, and IA for complex data visualization; built the platform's modular UI system from scratch in Figma.</li>
-    </ul>
-  </div>
-
-  <div class="job">
-    <div class="job-top"><div class="job-co">Blue Cross Blue Shield<span class="jrole">Senior Product / Design Systems Designer</span></div><div class="job-date">May 2018 – Dec 2019</div></div>
-    <div class="job-meta">Contract · Hybrid / Chicago, IL</div>
-    <p class="job-sum">Created and maintained the FIBER Design System, a coded, production-ready framework that accelerated product-to-market timelines.</p>
-    <ul>
-      <li>Defined typography, color, grids, and iconography; partnered with engineering on themeable, documented components.</li>
-      <li>Partnered with engineering on design-to-code handoff; mentored teams in accessibility and documentation standards.</li>
-    </ul>
-  </div>
-
-  <div class="job">
-    <div class="job-top"><div class="job-co">TransUnion<span class="jrole">Senior UX Designer, Design Systems</span></div><div class="job-date">Mar 2017 – Apr 2018</div></div>
-    <div class="job-meta">Contract · Hybrid / Chicago, IL</div>
-    <p class="job-sum">Designed the global TUCM Design System and visual identity for customer-facing and internal applications.</p>
-    <ul>
-      <li>Built responsive, scalable UI libraries and universal style guidelines.</li>
-    </ul>
-  </div>
-
-  <div class="job">
-    <div class="job-top"><div class="job-co">Maven Wave / Eviden<span class="jrole">UX Team Senior Lead, Design Systems</span></div><div class="job-date">Jan 2013 – Feb 2017</div></div>
-    <div class="job-meta">Full-Time · Hybrid / Chicago, IL</div>
-    <p class="job-sum">Directed conceptual and visual direction across Fortune 500 client projects, integrating UX principles with brand storytelling.</p>
-    <ul>
-      <li>Established scalable design workflows and early design-system patterns for clients including Google, AT&amp;T, and Nike.</li>
-      <li>Created prototypes, journey maps, and digital ecosystems across app, web, and co-branded products; mentored design teams.</li>
-    </ul>
-  </div>
-
-  <div class="job">
-    <div class="job-top"><div class="job-co">Biersma Creative <small>(merged into Maven Wave)</small><span class="jrole">Senior Designer &amp; UX Lead</span></div><div class="job-date">Jan 2005 – Jan 2013</div></div>
-    <div class="job-meta">Full-Time · Chicago, IL</div>
-    <p class="job-sum">Led visual brand and UX direction across healthcare, retail, and entertainment for clients including Aflac, AbbVie, Crate &amp; Barrel, Disney, Google, Nike, Herman Miller, and Salesforce.</p>
-  </div>
-
-  <div class="job">
-    <div class="job-top"><div class="job-co">Firebelly Design<span class="jrole">Junior Graphic Designer</span></div><div class="job-date">Jan 2003 – Jan 2005</div></div>
-    <div class="job-meta">Full-Time · Chicago, IL</div>
-    <p class="job-sum">Concept-to-execution brand and web design; print and digital for ComEd, Petco, Harris Bank, and Scholastic.</p>
-  </div>
-
-  <div class="sec-head"><span class="sec-num">III.</span><span class="sec-name">Skills</span></div>
-  <p class="skills"><b>UI &amp; Visual Design Craft</b> · Typography · Layout &amp; Composition · Color · <b>Native Mobile UI</b> (Apple HIG · Material Design) · Cross-Platform (iOS · Android · Web) · <b>Design Systems</b> (five built · contributor at GE &amp; Verizon) · Interaction &amp; Motion Design · Micro-Interactions · <b>AI-Accelerated Workflow</b> (Design Engineering · Claude Code · Figma Make · agent workflows · generative exploration) · High-Fidelity Prototyping (Figma · HTML/CSS) · Complex Data Visualization · Regulated Healthcare &amp; Enterprise UI · Accessibility (WCAG 2.2) · Art Direction &amp; Brand · Figma · Adobe Creative Suite</p>
-
-  <div class="sec-head"><span class="sec-num">IV.</span><span class="sec-name">Awards &amp; Education</span></div>
-  <div class="grid2">
-    <div>
-      <div class="item"><b>2020 Red Dot Award</b>, Interface Design<span class="meta">Edison Design System · GE Healthcare</span></div>
-      <div class="item"><b>2020 Fast Company</b>, Innovation by Design</div>
-      <div class="item"><b>2020 dmi:DVA</b>, Design Value Award</div>
-      <div class="item"><b>MSU Film Festival</b>, 1st, Published Works</div>
-    </div>
-    <div>
-      <div class="item"><b>Missouri State University</b> · Springfield, MO<span class="meta">BS, Electronic Arts</span><span class="meta">Minor: Mass Media &amp; Communications</span></div>
-    </div>
-  </div>
-
-  <div class="footer">
-    <div class="footer-links">
-      <span><span class="lab">Work</span><a href="https://www.mikelrosenthal.com">MikelRosenthal.com</a></span>
-      <span><span class="lab">Art</span><a href="https://pitchblacknight.com">PitchBlacKnight.com</a></span>
-    </div>
-    <div class="copy">© 2026 Mikel Rosenthal · PBK Studio · Chicago</div>
-  </div>
-</div>
-</body>
-</html>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Mikel Rosenthal · Senior-Product-Designer-AI-Systems</title><style>@font-face{font-family:'IBM Plex Sans';font-weight:400;src:url(https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5/files/ibm-plex-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Sans';font-weight:500;src:url(https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5/files/ibm-plex-sans-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Sans';font-weight:600;src:url(https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5/files/ibm-plex-sans-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Sans';font-weight:700;src:url(https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5/files/ibm-plex-sans-latin-700-normal.woff2) format('woff2')}
+*{box-sizing:border-box;margin:0;padding:0}@page{size:8.5in 11in;margin:.36in .5in}
+html,body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}a{color:inherit;text-decoration:none}
+body{font-family:'IBM Plex Sans',Arial,sans-serif;font-size:9.0pt;line-height:1.25;color:#333;font-feature-settings:"tnum"}
+.name{font-weight:700;font-size:2.7em;letter-spacing:-.03em;line-height:1;color:#111;margin-bottom:.25em}.name em{font-style:normal;color:#2440d8}
+.role{font-weight:600;font-size:1.05em;color:#111;margin-bottom:.45em}.contact{font-size:.92em;color:#3a3a3a}.contact span+span::before{content:" · ";color:#888}
+h2{background:#d9e0fb;border-left:3px solid #2440d8;padding:.3em .55em .25em;font-weight:700;font-size:1.1em;text-transform:uppercase;letter-spacing:.08em;margin:.6em 0 .32em;color:#111;break-after:avoid}
+p.s{margin-bottom:.35em}.cap{display:block;padding:.2em 0 .2em 9em;text-indent:-9em;border-bottom:1px solid #e3e3e3}.cap:last-child{border:0}
+.cap b{display:inline-block;width:calc(9em / .92);text-indent:0;font-weight:600;color:#111;font-size:.92em}
+.job{margin-bottom:.4em}.jt{display:flex;justify-content:space-between;align-items:baseline;gap:1em;break-after:avoid}
+.jc{font-weight:700;font-size:1.15em;color:#111}.jr{font-weight:500;color:#2440d8;margin-left:.6em}.jd{font-weight:600;color:#111;font-size:.92em;white-space:nowrap}
+.jm{font-size:.85em;color:#777;margin:.05em 0 .3em;break-after:avoid}.js{margin-bottom:.25em}ul{list-style:none}
+li{position:relative;padding-left:1.1em;margin-bottom:.18em;break-inside:avoid;text-wrap:pretty}
+li::before{content:"";position:absolute;left:.1em;top:.55em;width:.35em;height:.35em;background:#2440d8}
+.mode{margin-bottom:.3em}.mode b{color:#111;font-weight:600}.mode a{color:#2440d8;text-decoration:underline;text-underline-offset:2px}</style></head><body>
+<header><h1 class="name">Mikel <em>Rosenthal</em></h1><div class="role">Senior Product, UX &amp; Visual Designer · AI Design Systems · Figma &amp; Claude Code</div>
+<div class="contact"><span>mikelrosenthal@me.com</span><span>+1 (773) 490-6923</span><span>Chicago Heights, IL · Chicago area</span></div>
+<div class="contact"><span><a href="https://mikelrosenthal.com">mikelrosenthal.com</a></span><span><a href="https://www.linkedin.com/in/mikel-rosenthal-5b85b17">linkedin.com/in/mikel-rosenthal-5b85b17</a></span></div></header>
+<h2>Summary</h2>
+<p class="s">Senior Product Designer with 23 years across agency, product, and systems work: brand and digital concepts for Google, Nike, Disney, Herman Miller, and Salesforce, and enterprise design systems at GE Healthcare (2020 Red Dot Award), Blue Cross Blue Shield, and Avant. Turns ideas into working prototypes and production front end with Claude Code, Figma Make, and agent workflows, so concepts can be clicked and tested before they ship.</p>
+<p class="s">Recent work includes NorthStar, an AI builder that generates on-system UI from its own components, and Tokens Out, a Figma plugin. Also an experimental composer with 400+ works and a visual artist releasing as PitchBlacKnight.</p>
+<h2>Skills</h2>
+<div class="cap"><b>Product design:</b><span>Product and UX design · User research · Usability testing · Wireframing · Interaction design · Prototyping · Information architecture · Journey maps · Contextual inquiry · Design thinking · A/B testing · Data visualization · Apple HIG and Material Design · Mobile (iOS, Android) and web</span></div>
+<div class="cap"><b>AI and tools:</b><span>Claude · Claude Code · Codex · ChatGPT · Figma Make · Adobe Firefly · Photoshop generative fill · MCP-connected tooling · Figma · FigJam · Tokens Studio · Sketch · Axure · Balsamiq · Blender · Keynote · Obsidian · Jira · GitHub · Vercel · Adobe Photoshop, Illustrator, InDesign (expert) · Adobe Creative Suite</span></div>
+<div class="cap"><b>Figma and code:</b><span>Variables and modes · Variants, component properties, and auto layout · Shared libraries · Dev Mode · Code Connect · Figma Make · Figma MCP server · Design-to-code handoff · Plugin development · HTML, CSS, JavaScript · Git</span></div>
+<div class="cap"><b>Design systems:</b><span>Design tokens (primitive, semantic, component) · Component library and variant architecture · Multi-brand theming with variables and modes · Documentation · Governance and contribution · Versioning · DesignOps · Audits and migration standards</span></div>
+<div class="cap"><b>Visual and brand:</b><span>UI and visual design craft · Typography · Color · Layout and composition · Iconography · Brand identity and guidelines · Art direction · Motion design · Retail and e-commerce · Marketing asset libraries</span></div>
+<div class="cap"><b>Collaboration:</b><span>Cross-functional work with engineers, product managers, and stakeholders · Agile delivery · Design leadership and mentoring · Design QA · WCAG 2.2 accessibility · Inclusive design</span></div>
+<h2>Experience</h2>
+<div class="job"><div class="jt"><div><span class="jc">PBK Studio</span><span class="jr">Principal Designer</span></div><div class="jd">Dec 2025 – Present</div></div><div class="jm">Independent studio · Remote · Chicago Heights, IL</div><ul><li>Full-service practice: web and application design and builds, branding, and design systems for SaaS, B2B, and B2C clients across healthcare, fintech, insurance, real estate, and entertainment, from UX flows to component architecture, governance, and accessibility, with engineering handoff built in.</li><li>Built NorthStar, a design system driven by Figma variables and modes, a living documentation site that updates with every change as the single source of truth for developers, and an AI builder that generates on-system UI from its own components. Wrote Tokens Out, a Figma plugin that hands Figma variables and modes to engineers.</li><li>Design in Figma and ship front end with Claude Code, from prototype to production.</li></ul></div>
+<div class="job"><div class="jt"><div><span class="jc">Verizon</span><span class="jr">Senior Design System Designer II</span></div><div class="jd">Nov 2025</div></div><div class="jm">Short-term contract · Remote</div><div class="js">Designed a responsive calendar component for the Verizon Design System, used across mobile and desktop. It fit the team&#x27;s existing workflow and was delivered within the first week.</div></div>
+<div class="job"><div class="jt"><div><span class="jc">The Bettering Company</span><span class="jr">Brand and Design Systems Designer</span></div><div class="jd">Sep 2024 – Aug 2025</div></div><div class="jm">Freelance · Remote · <a href="https://www.thatsbettering.com">thatsbettering.com</a></div><div class="js">Translated the company&#x27;s core values into a new brand identity and a lightweight design system, with reusable components and guidelines that keep brand, marketing, and product consistent without a dedicated designer.</div></div>
+<div class="job"><div class="jt"><div><span class="jc">Avant</span><span class="jr">Lead UX Designer</span></div><div class="jd">May 2021 – Aug 2024</div></div><div class="jm">Full-time · Hybrid, Chicago, IL</div><div class="js">Led product and brand design, building the Pathfinder Design System and a brand and marketing library side by side.</div><ul><li>Led Pathfinder&#x27;s product UI and the system beneath it: three layers of Figma variables and modes, themeable variants, versioning, and governance, shipped alongside the product team.</li><li>Introduced a 200+ asset brand and marketing library that let 350+ Trusted Advisors produce consistent, on-brand material without a designer bottleneck.</li><li>Reorganized 16 separate tools into one deal flow with five states for Trusted Advisors and sales engineers. With no usage data to start, ran contextual inquiry with advisors, then A/B tested the designs of dense, data-heavy tooling in a dark-themed product UI.</li></ul></div>
+<div class="job"><div class="jt"><div><span class="jc">GE Healthcare</span><span class="jr">Senior UX/UI Product Designer, Design Systems</span></div><div class="jd">Sep 2020 – Feb 2021</div></div><div class="jm">Contract via Translucent Innovation Consulting · Hybrid, Chicago, IL</div><div class="js">Core contributor to the Edison Design System, unifying 40+ regulated clinical and enterprise products.</div><ul><li>Designed modules in the context of clinical product workflows, and built the component libraries, reusable modules, and UX documentation used across clinical products and device services; took modules directly to clinical teams with design reviews and usage guidance that held adoption across a large matrixed organization.</li><li>Worked with accessibility and compliance specialists on patterns where legibility and error prevention were patient safety issues.</li></ul></div>
+<div class="job"><div class="jt"><div><span class="jc">SurePeople</span><span class="jr">Lead UX/UI Designer</span></div><div class="jd">Jun 2020 – Sep 2020</div></div><div class="jm">Freelance · Remote</div><div class="js">Led the UX/UI and visual direction for the PRISM psychometric app, taking it from concept to a developer-ready application: built its modular UI system from scratch in Figma, with reusable visualization patterns for complex behavioral data, and defined the interaction models, visual hierarchy, and information architecture.</div></div>
+<div class="job"><div class="jt"><div><span class="jc">Blue Cross Blue Shield</span><span class="jr">Senior Product Designer, Design Systems</span></div><div class="jd">Jun 2019 – Dec 2019</div></div><div class="jm">Contract · Hybrid, Chicago, IL</div><div class="js">Built the FIBER Design System from nothing to 54 production components used by three product teams, a coded framework unifying brand and product UI.</div><ul><li>Defined typography, color, grids, iconography, and themed component architecture, with developers so the coded library matched the design in naming, structure, and behavior. Ran the system as a product (intake, release cadence, versioning, deprecation) and mentored teams on accessibility and correct usage.</li></ul></div>
+<div class="job"><div class="jt"><div><span class="jc">TransUnion</span><span class="jr">Senior UX Designer</span></div><div class="jd">Mar 2017 – Apr 2018</div></div><div class="jm">Contract · Hybrid, Chicago, IL</div><div class="js">Designed the global TUCM Design System and visual identity: responsive UI libraries and style guidelines applied across regions and product teams, with UI design for customer-facing and internal applications.</div></div>
+<div class="job"><div class="jt"><div><span class="jc">Maven Wave</span><span class="jr">UX Team Senior Lead, Design Systems</span></div><div class="jd">2013 – Feb 2017</div></div><div class="jm">Full-time · Hybrid, Chicago, IL · Agency</div><ul><li>Managed creative teams and directed concept, UX, and visual direction across Fortune 500 engagements for Google, AT&amp;T, and Nike, including a steady stream of Google work through Maven Wave&#x27;s Google Cloud partnership; ran client working sessions and reviews.</li><li>Created prototypes and journey maps for app, web, and co-branded products; established early design system patterns and mentored the designers who used them.</li></ul></div>
+<div class="job"><div class="jt"><div><span class="jc">Biersma Creative</span><span class="jr">Senior Designer and UX Lead</span></div><div class="jd">2005 – 2013</div></div><div class="jm">Chicago, IL · Agency (merged into Maven Wave)</div><div class="js">Brand and UX direction across healthcare, retail, and entertainment for Aflac, AbbVie, Crate &amp; Barrel, Disney, Google, Nike, Herman Miller, and Salesforce.</div></div>
+<div class="job"><div class="jt"><div><span class="jc">Firebelly Design</span><span class="jr">Junior Graphic Designer</span></div><div class="jd">2003 – 2005</div></div><div class="jm">Chicago, IL · Agency</div><div class="js">Brand and web design for ComEd, Petco, Harris Bank, and Scholastic.</div></div>
+<h2>Selected Work</h2>
+<div class="mode"><b><a href="https://mikelrosenthal.com/northstar/">NorthStar Design System</a>:</b> Living documentation and an AI screen builder.</div>
+<div class="mode"><b><a href="https://mikelrosenthal.com/pathfinder.html">Pathfinder case study</a>:</b> 16 tools reorganized into one deal flow, from research to system.</div>
+<div class="mode"><b><a href="https://pathfinder-docs.vercel.app/">Pathfinder documentation</a>:</b> The system rebuilt as a live reference site.</div>
+<div class="mode"><b><a href="https://www.ethosdesignsystem.com/">Edison Design System (GE Healthcare)</a>:</b> The live, award-winning system.</div>
+<h2>Education</h2><div><b style="color:#111">Missouri State University · Springfield, MO</b><br>BS, Electronic Arts &amp; Design · Minor in Mass Media &amp; Communications</div>
+<h2>Awards</h2><ul><li>2020 Red Dot Award, Interface Design (Edison Design System, GE Healthcare)</li><li>2020 Fast Company Innovation by Design and dmi:DVA Design Value Award (Edison)</li><li>2002 MSU Film Festival, 1st Place, short film (Missouri State University)</li><li>Published work in <i>1000 Greetings</i> (2005)</li></ul></body></html>
