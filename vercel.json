@@ -7,6 +7,7 @@
     { "source": "/bcbs-fiber.html", "destination": "/#systems", "permanent": false },
     { "source": "/ge-edison.html", "destination": "/edison.html", "permanent": false },
     { "source": "/surepeople-prism.html", "destination": "/#systems", "permanent": false },
-    { "source": "/transunion-tucm.html", "destination": "/#systems", "permanent": false }
+    { "source": "/transunion-tucm.html", "destination": "/#systems", "permanent": false },
+    { "source": "/epdesign", "destination": "https://claude.ai/artifact/HDXr8tk2pd398RtFRbQJ37", "permanent": false }
   ]
 }
