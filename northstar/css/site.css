@@ -717,7 +717,8 @@ body:not(.is-home) .shell::before { content: ""; position: absolute; top: 0; bot
 /* The film runs from the headline cap line to the bottom of the buttons; the stats row spans both columns below. */
 .hm-film-bg { position: relative; min-width: 0; display: flex; }
 .hm-film__video { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: left center; border-radius: var(--ns-radius-xl); border: 1px solid var(--ns-border-subtle); box-sizing: border-box; }
-:root[data-theme="light"] .hm-film-bg { display: none; }
+/* The film is NorthStar's own, so it is hidden in Light and while another brand is on. */
+:root[data-theme="light"] .hm-film-bg, :root[data-brand] .hm-film-bg { display: none; }
 .hm-film__ctl { position: absolute; right: var(--ns-space-5); bottom: var(--ns-space-5); z-index: 2; }
 .hm-film__btn { font: 400 13px/1 var(--ns-font-sans); padding: var(--ns-space-3) var(--ns-space-5); border-radius: 999px; border: 1px solid var(--ns-border-strong); background: color-mix(in srgb, var(--ns-black) 70%, transparent); color: var(--ns-text-primary); cursor: pointer; backdrop-filter: blur(6px); }
 .hm-film__btn:focus-visible { outline: 2px solid var(--ns-focus-ring); outline-offset: 2px; }

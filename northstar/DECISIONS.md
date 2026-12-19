@@ -277,3 +277,13 @@ Each entry: the problem, options rejected and why, what was tested, what shipped
 **Test.** 14 of 14 contrast pairs still pass for both brands in Dark and Light. With no brand on, the visual check shows no pixel change.
 
 **Ship.** Published 2026-12-19.
+
+## 2026-12-19 · Brands: home film hidden under a brand
+
+**Define.** The home page film card is a video of NorthStar, so under Easting or Pellory it showed the wrong brand.
+
+**Build.** One rule in `css/site.css`: the film card is hidden while `data-brand` is set, the same way it is already hidden in Light. The hero copy keeps its column.
+
+**Test.** Film shows with no brand on and is gone with Easting or Pellory. No sideways scroll at 1440.
+
+**Ship.** Published 2026-12-19.
