@@ -13,7 +13,7 @@ The main rules file. Read it first. Code is the source of truth; Figma is synced
 ## Brands
 
 - A brand pack (`js/brands.js`) holds a logo, one to three seed colors and a display face. `node tools/brand-build.mjs` writes `css/brands.css` and `tokens/brands.json` and fails if a generated pair misses WCAG 2.2 AA. Never edit `css/brands.css` by hand.
-- A pack re-values existing semantic roles for Dark and Light. It adds no token names. High Contrast and the status colors are the same for every brand.
+- A pack re-values existing semantic roles for Dark and Light, plus the brand hues of the palette (blue, teal, purple and their near shades, and navy-900), because docs chrome and color-block tiles use those directly. Status hues and the neutral ramps never change. It adds no token names. High Contrast and the status colors are the same for every brand.
 - NorthStar is the system; brands are optional extras, off by default. Turn one on with `data-brand="<id>"` on `<html>` and off by removing it. Draw the logo only with `NS.logoSvg` and `NS.wordmarkSvg`, which follow the brand.
 - Display type (weight 800) uses `--ns-font-display`. A pack may set it; body text stays Open Sans in every brand.
 - Layout, spacing, radius, components and chart structure never change per brand.

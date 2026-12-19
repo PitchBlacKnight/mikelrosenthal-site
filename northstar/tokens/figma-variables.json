@@ -1,6 +1,6 @@
 {
  "file": "VZxmDNQiosTN6gqnvEQ65Z",
- "captured": "2026-12-18 after the brand modes were added (Easting and Pellory, Dark and Light)",
+ "captured": "2026-12-19 after the brand hues were added to the brand modes",
  "collections": {
   "Primitives / Colors": {
    "modes": [
@@ -348,28 +348,28 @@
      "Dark": "#023aff",
      "Light": "#023aff",
      "High Contrast": "#023aff",
-     "Easting Dark": "#023aff",
-     "Easting Light": "#023aff",
-     "Pellory Dark": "#023aff",
-     "Pellory Light": "#023aff"
+     "Easting Dark": "#d93c21",
+     "Easting Light": "#d93c21",
+     "Pellory Dark": "#be2c73",
+     "Pellory Light": "#b8256e"
     },
     "accent/purple": {
      "Dark": "#991bfa",
      "Light": "#991bfa",
      "High Contrast": "#991bfa",
-     "Easting Dark": "#991bfa",
-     "Easting Light": "#991bfa",
-     "Pellory Dark": "#991bfa",
-     "Pellory Light": "#991bfa"
+     "Easting Dark": "#c8962e",
+     "Easting Light": "#bc8b1e",
+     "Pellory Dark": "#5b6ee8",
+     "Pellory Light": "#5b6ee8"
     },
     "accent/teal": {
      "Dark": "#01f1e3",
      "Light": "#01f1e3",
      "High Contrast": "#01f1e3",
-     "Easting Dark": "#01f1e3",
-     "Easting Light": "#01f1e3",
-     "Pellory Dark": "#01f1e3",
-     "Pellory Light": "#01f1e3"
+     "Easting Dark": "#318868",
+     "Easting Light": "#388f6d",
+     "Pellory Dark": "#0e8c9a",
+     "Pellory Light": "#0e8c9a"
     },
     "accent/green": {
      "Dark": "#5eff5a",
@@ -753,10 +753,10 @@
      "Dark": "#023aff1f",
      "Light": "#023aff12",
      "High Contrast": "#023aff1f",
-     "Easting Dark": "#023aff1f",
-     "Easting Light": "#023aff12",
-     "Pellory Dark": "#023aff1f",
-     "Pellory Light": "#023aff12"
+     "Easting Dark": "#47211a",
+     "Easting Light": "#ffe9e4",
+     "Pellory Dark": "#45202f",
+     "Pellory Light": "#ffe7ef"
     },
     "field/bg": {
      "Dark": "#121216",
@@ -780,10 +780,10 @@
      "Dark": "#991bfa",
      "Light": "#991bfa",
      "High Contrast": "#991bfa",
-     "Easting Dark": "#991bfa",
-     "Easting Light": "#991bfa",
-     "Pellory Dark": "#991bfa",
-     "Pellory Light": "#991bfa"
+     "Easting Dark": "#c8962e",
+     "Easting Light": "#bc8b1e",
+     "Pellory Dark": "#5b6ee8",
+     "Pellory Light": "#5b6ee8"
     },
     "interactive/secondary-bg": {
      "Dark": "#1e1e24",

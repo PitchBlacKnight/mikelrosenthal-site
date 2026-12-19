@@ -1,5 +1,6 @@
 /* Brand packs. A pack is a logo, one to three seed colors and a display face. Structure, spacing, components,
-   charts and dials are the same for every brand; a pack re-values existing semantic roles only.
+   charts and dials are the same for every brand; a pack re-values existing semantic roles and the brand hues
+   of the palette (blue, teal, purple). It adds no token names.
 
    To add a brand: add a pack to PACKS, run `node tools/brand-build.mjs` (writes css/brands.css and the contrast
    report), then set data-brand="<id>" on <html>. NS.setBrand(id) does that on this site and swaps the logo.
@@ -137,6 +138,14 @@
     set("widget-bg", tile); set("widget-inset", bg.inset); set("widget-track", bg.track); set("widget-band", bg.band); set("widget-grid", bg.grid);
     set("widget-muted", dark ? n(0.66, 0.02) : n(0.58, 0.02));
     set("chart-label-text", fit(dark ? n(0.8, 0.02) : n(0.5, 0.02), [tile], 4.5));
+    /* brand hues of the palette. Docs chrome, a few dashboard styles and color-block tiles use these directly,
+       so a brand re-values them too: blue is the action color, teal the accent, purple the support color.
+       Status hues (green, yellow, red) and the neutral ramps are never touched. */
+    set("blue-500", primary); set("blue-700", v["--ns-interactive-primary-hover"]); set("sky-500", primary);
+    set("teal-500", v["--ns-chart-series-1"]); set("cyan-400", v["--ns-chart-series-1"]);
+    set("purple-500", v["--ns-chart-series-3"]); set("violet-600", v["--ns-chart-series-3"]);
+    set("persian-500", v["--ns-chart-series-4"]); set("navy-900", tile);
+    set("status-info-bg", dark ? ok(0.3, 0.06, pH) : ok(0.95, 0.03, pH));
     /* the shipped tile sheen darkens a corner by 26%: right on navy, heavy on a pale tile, so light packs soften it */
     if (!dark) v["--ns-chart-sheen"] = "linear-gradient(150deg, transparent 0%, transparent 42%, color-mix(in srgb, #000000 5%, transparent) 100%)";
     return { vars: v, report };

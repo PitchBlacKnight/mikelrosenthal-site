@@ -265,3 +265,15 @@ Each entry: the problem, options rejected and why, what was tested, what shipped
 **Changed the same day.** The owner said the brands must not be the main feature: NorthStar is the look, the others are extras to turn on and off. The always-visible header menu was removed (it also caused sideways scroll at 1280px).
 
 **Figma, 2026-12-18 (on the owner's request for a Figma example).** Semantic / Colors gained four modes: Easting Dark, Easting Light, Pellory Dark, Pellory Light (seven in all). 44 roles per mode hold the generated values from `tokens/brands.json` as raw colors; the other roles copy the Dark or Light value. New STRING variable `font/display` (scope font family, `var(--ns-font-display)`): Open Sans in the three system modes, Besley and Red Hat Display in the brand modes. New page Brands (after Foundations) with the Logo component set (Brand = NorthStar, Easting, Pellory; fills on `text/primary` and `logo/star`) and the board "Brands example": Campaign command and Status wall cloned in NorthStar Dark, Easting Light and Pellory Dark. In those clones the tiles' pinned Dark mode was cleared so they follow the row; the source frames on Dashboard layouts v2 were not touched. Later the same day: `tokens/figma-variables.json` was refreshed from the live file and `tools/token-drift.mjs` now compares the four brand modes with `css/brands.css` (642 values). It found `chart/track` and `chart/target` wrong in the two brand Light modes (copied Light values where the CSS follows `widget-track` and `text-primary`); both now alias those roles in Figma. `tokens/figma-components.json` needed no refresh: no control in the component map changed. Not done: component sets do not use `font/display` (only the example titles do); the color-block tile on `accent/teal` stays teal in every brand.
+
+## 2026-12-19 · Brands: leftover NorthStar colors under a brand
+
+**Define.** With a brand on, the hero rays, the sidebar group highlights, color-block tiles and some dashboard page styles stayed NorthStar blue, teal or purple, because they read palette tokens directly (about 100 uses).
+
+**Build.** The generator now also re-values the palette's brand hues per brand and theme: `blue-500`, `blue-700`, `sky-500` (action), `teal-500`, `cyan-400` (accent), `purple-500`, `violet-600`, `persian-500` (support and fourth series), `navy-900` (tile surface), and `status-info-bg`. The hero rays take the pack's seed colors and are rebuilt when the brand changes.
+
+**Rejected.** Rewriting each of the uses to a semantic role: it would touch shipped NorthStar styles for no visible gain there, and any missed one would show again. Re-valuing green, yellow or red: those carry status.
+
+**Test.** 14 of 14 contrast pairs still pass for both brands in Dark and Light. With no brand on, the visual check shows no pixel change.
+
+**Ship.** Published 2026-12-19.

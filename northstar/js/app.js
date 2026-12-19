@@ -57,6 +57,7 @@
     if (persist && !params.get("brand")) try { localStorage.setItem(BRAND_KEY, pack.id); } catch (e) {}
     const a = document.querySelector(".hdr .brand");
     if (a) { a.innerHTML = NS.logoSvg("brand__logo", "", true) + NS.wordmarkSvg("brand__word", "", true); a.setAttribute("aria-label", NS.LOGO.name + " home"); }
+    const rays = document.querySelector(".hero-rays"); if (rays) { if (typeof NS.raysStop === "function") NS.raysStop(); rays.remove(); }
     const off = document.getElementById("brand-off"); if (off) { off.textContent = pack.shipped ? "" : pack.name + " brand \u00d7"; off.setAttribute("aria-label", pack.shipped ? "" : `Turn off the ${pack.name} brand`); off.title = "Turn off this brand and go back to NorthStar"; }
   };
   NS.brand.set(getBrand());
@@ -153,7 +154,8 @@
       bg.className = "hero-rays";
       bg.setAttribute("aria-hidden", "true");
       document.querySelector(".shell").prepend(bg);
-      NS.sideRays(bg, { rayColor2: "#3B82F6", spread: 3, falloff: 1.1, intensity: 2, sourceX: 0.8, sourceY: -0.35 });
+      const seeds = NS.brand.current.seeds; /* a brand lights the rays with its own colors */
+      NS.raysStop = NS.sideRays(bg, { ...(seeds ? { rayColor1: seeds.support || seeds.accent || seeds.primary } : {}), rayColor2: seeds ? seeds.primary : "#3B82F6", spread: 3, falloff: 1.1, intensity: 2, sourceX: 0.8, sourceY: -0.35 });
       bg.insertAdjacentHTML("beforeend", NS.logoSvg("hero-rays__mark"));
     }
     main.innerHTML = `${header}${tabsHtml}<div class="prose">${html}</div>${idx >= 0 && !page.home ? feedback : ""}${pn}${footer}`;

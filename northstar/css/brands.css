@@ -70,6 +70,16 @@
   --ns-widget-grid: #36322b;
   --ns-widget-muted: #989185;
   --ns-chart-label-text: #c4bdb0;
+  --ns-blue-500: #d93c21;
+  --ns-blue-700: #c72808;
+  --ns-sky-500: #d93c21;
+  --ns-teal-500: #318868;
+  --ns-cyan-400: #318868;
+  --ns-purple-500: #c8962e;
+  --ns-violet-600: #c8962e;
+  --ns-persian-500: #50a9d9;
+  --ns-navy-900: #211d17;
+  --ns-status-info-bg: #47211a;
 }
 :root[data-brand="easting"][data-theme="light"] {
   --ns-background-primary: #fbf5ea;
@@ -138,6 +148,16 @@
   --ns-widget-grid: #d8d0c3;
   --ns-widget-muted: #80796d;
   --ns-chart-label-text: #696257;
+  --ns-blue-500: #d93c21;
+  --ns-blue-700: #c72808;
+  --ns-sky-500: #d93c21;
+  --ns-teal-500: #388f6d;
+  --ns-cyan-400: #388f6d;
+  --ns-purple-500: #bc8b1e;
+  --ns-violet-600: #bc8b1e;
+  --ns-persian-500: #167ba8;
+  --ns-navy-900: #fffdfb;
+  --ns-status-info-bg: #ffe9e4;
   --ns-chart-sheen: linear-gradient(150deg, transparent 0%, transparent 42%, color-mix(in srgb, #000000 5%, transparent) 100%);
 }
 
@@ -210,6 +230,16 @@
   --ns-widget-grid: #393033;
   --ns-widget-muted: #9d8d92;
   --ns-chart-label-text: #c9b9be;
+  --ns-blue-500: #be2c73;
+  --ns-blue-700: #ad1565;
+  --ns-sky-500: #be2c73;
+  --ns-teal-500: #0e8c9a;
+  --ns-cyan-400: #0e8c9a;
+  --ns-purple-500: #5b6ee8;
+  --ns-violet-600: #5b6ee8;
+  --ns-persian-500: #8e97e2;
+  --ns-navy-900: #241b1e;
+  --ns-status-info-bg: #45202f;
 }
 :root[data-brand="pellory"][data-theme="light"] {
   --ns-background-primary: #fff2f6;
@@ -278,5 +308,15 @@
   --ns-widget-grid: #ddccd1;
   --ns-widget-muted: #85767b;
   --ns-chart-label-text: #6d5f63;
+  --ns-blue-500: #b8256e;
+  --ns-blue-700: #a70a60;
+  --ns-sky-500: #b8256e;
+  --ns-teal-500: #0e8c9a;
+  --ns-cyan-400: #0e8c9a;
+  --ns-purple-500: #5b6ee8;
+  --ns-violet-600: #5b6ee8;
+  --ns-persian-500: #626ab1;
+  --ns-navy-900: #fffdfe;
+  --ns-status-info-bg: #ffe7ef;
   --ns-chart-sheen: linear-gradient(150deg, transparent 0%, transparent 42%, color-mix(in srgb, #000000 5%, transparent) 100%);
 }
