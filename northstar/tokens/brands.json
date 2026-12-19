@@ -1,0 +1,720 @@
+{
+ "easting": {
+  "name": "Easting",
+  "note": "Invented demo brand. A survey and mapping company: the mark is the triangulation station symbol from topographic maps.",
+  "display": "\"Besley\", Georgia, serif",
+  "seeds": {
+   "primary": "#e5482d",
+   "accent": "#1e7a5a",
+   "support": "#c8962e"
+  },
+  "themes": {
+   "dark": {
+    "vars": {
+     "--ns-background-primary": "#0e0b05",
+     "--ns-background-secondary": "#130f08",
+     "--ns-background-surface": "#16120c",
+     "--ns-background-elevated": "#211d17",
+     "--ns-background-shell": "#130f09",
+     "--ns-background-selected": "#41211b",
+     "--ns-background-inverse": "#fcf6ec",
+     "--ns-layer-01": "#16120c",
+     "--ns-layer-02": "#211d17",
+     "--ns-layer-03": "#2a261f",
+     "--ns-field-bg": "#1d1912",
+     "--ns-field-01": "#1d1912",
+     "--ns-field-hover-01": "#25211a",
+     "--ns-layer-hover-01": "#25211a",
+     "--ns-layer-selected-01": "#41211b",
+     "--ns-field-02": "#1d1912",
+     "--ns-field-hover-02": "#25211a",
+     "--ns-layer-hover-02": "#25211a",
+     "--ns-layer-selected-02": "#41211b",
+     "--ns-field-03": "#1d1912",
+     "--ns-field-hover-03": "#25211a",
+     "--ns-layer-hover-03": "#25211a",
+     "--ns-layer-selected-03": "#41211b",
+     "--ns-text-primary": "#fbfaf7",
+     "--ns-text-secondary": "#cfcac1",
+     "--ns-text-tertiary": "#afaaa1",
+     "--ns-text-disabled": "#6d6860",
+     "--ns-text-inverse": "#0e0b05",
+     "--ns-border-subtle": "#2c2821",
+     "--ns-border-default": "#3c3730",
+     "--ns-border-strong": "#6d6860",
+     "--ns-border-subtle-01": "#2c2821",
+     "--ns-border-strong-01": "#6d6860",
+     "--ns-border-subtle-02": "#2c2821",
+     "--ns-border-strong-02": "#6d6860",
+     "--ns-border-subtle-03": "#2c2821",
+     "--ns-border-strong-03": "#6d6860",
+     "--ns-interactive-secondary-bg": "#27231c",
+     "--ns-interactive-secondary-hover": "#343028",
+     "--ns-interactive-primary": "#d93c21",
+     "--ns-text-on-color": "#ffffff",
+     "--ns-interactive-primary-hover": "#c72808",
+     "--ns-interactive-primary-active": "#b51f00",
+     "--ns-focus-field": "#c72808",
+     "--ns-status-info": "#eb4e33",
+     "--ns-text-link": "#4aa07e",
+     "--ns-text-accent": "#4aa07e",
+     "--ns-focus-ring": "#1e7a5a",
+     "--ns-logo-star": "#1e7a5a",
+     "--ns-chart-series-1": "#318868",
+     "--ns-chart-series-2": "#e5482d",
+     "--ns-chart-series-3": "#c8962e",
+     "--ns-chart-series-4": "#50a9d9",
+     "--ns-chart-series-5": "#989185",
+     "--ns-viz-1": "#318868",
+     "--ns-viz-2": "#c8962e",
+     "--ns-viz-4": "#e5482d",
+     "--ns-viz-7": "#50a9d9",
+     "--ns-chart-ramp-from": "#e5482d",
+     "--ns-widget-bg": "#211d17",
+     "--ns-widget-inset": "#090602",
+     "--ns-widget-track": "#19150f",
+     "--ns-widget-band": "#19150f",
+     "--ns-widget-grid": "#36322b",
+     "--ns-widget-muted": "#989185",
+     "--ns-chart-label-text": "#c4bdb0"
+    },
+    "moved": [
+     {
+      "token": "interactive-primary",
+      "seed": "#e5482d",
+      "out": "#d93c21",
+      "why": "white button label on the action color"
+     },
+     {
+      "token": "text-link",
+      "seed": "#1e7a5a",
+      "out": "#4aa07e",
+      "why": "link text on page, tile and selected surfaces"
+     },
+     {
+      "token": "chart-series-1",
+      "seed": "#1e7a5a",
+      "out": "#318868",
+      "why": "text on an accent-colored tile"
+     }
+    ],
+    "pairs": [
+     {
+      "fg": "text-primary",
+      "bg": "background-primary",
+      "target": 4.5,
+      "ratio": 18.83
+     },
+     {
+      "fg": "text-secondary",
+      "bg": "background-primary",
+      "target": 4.5,
+      "ratio": 12.04
+     },
+     {
+      "fg": "text-secondary",
+      "bg": "background-elevated",
+      "target": 4.5,
+      "ratio": 10.27
+     },
+     {
+      "fg": "text-on-color",
+      "bg": "interactive-primary",
+      "target": 4.5,
+      "ratio": 4.55
+     },
+     {
+      "fg": "interactive-primary",
+      "bg": "background-primary",
+      "target": 3,
+      "ratio": 4.32
+     },
+     {
+      "fg": "text-link",
+      "bg": "background-primary",
+      "target": 4.5,
+      "ratio": 6.19
+     },
+     {
+      "fg": "text-link",
+      "bg": "background-elevated",
+      "target": 4.5,
+      "ratio": 5.28
+     },
+     {
+      "fg": "focus-ring",
+      "bg": "background-primary",
+      "target": 3,
+      "ratio": 3.73
+     },
+     {
+      "fg": "logo-star",
+      "bg": "background-primary",
+      "target": 3,
+      "ratio": 3.73
+     },
+     {
+      "fg": "chart-series-1",
+      "bg": "widget-bg",
+      "target": 3,
+      "ratio": 3.87
+     },
+     {
+      "fg": "chart-series-2",
+      "bg": "widget-bg",
+      "target": 3,
+      "ratio": 4.23
+     },
+     {
+      "fg": "chart-series-3",
+      "bg": "widget-bg",
+      "target": 3,
+      "ratio": 6.27
+     },
+     {
+      "fg": "chart-series-4",
+      "bg": "widget-bg",
+      "target": 3,
+      "ratio": 6.4
+     },
+     {
+      "fg": "chart-label-text",
+      "bg": "widget-bg",
+      "target": 4.5,
+      "ratio": 8.98
+     }
+    ]
+   },
+   "light": {
+    "vars": {
+     "--ns-background-primary": "#fbf5ea",
+     "--ns-background-secondary": "#f6efe4",
+     "--ns-background-surface": "#fffcf7",
+     "--ns-background-elevated": "#fffdfb",
+     "--ns-background-shell": "#f4ede1",
+     "--ns-background-selected": "#ffe4de",
+     "--ns-background-inverse": "#120f09",
+     "--ns-layer-01": "#fffcf7",
+     "--ns-layer-02": "#fffdfb",
+     "--ns-layer-03": "#f6efe4",
+     "--ns-field-bg": "#f4eee3",
+     "--ns-field-01": "#f4eee3",
+     "--ns-field-hover-01": "#ece5d9",
+     "--ns-layer-hover-01": "#ece5d9",
+     "--ns-layer-selected-01": "#ffe4de",
+     "--ns-field-02": "#f4eee3",
+     "--ns-field-hover-02": "#ece5d9",
+     "--ns-layer-hover-02": "#ece5d9",
+     "--ns-layer-selected-02": "#ffe4de",
+     "--ns-field-03": "#f4eee3",
+     "--ns-field-hover-03": "#ece5d9",
+     "--ns-layer-hover-03": "#ece5d9",
+     "--ns-layer-selected-03": "#ffe4de",
+     "--ns-text-primary": "#1b150b",
+     "--ns-text-secondary": "#534c41",
+     "--ns-text-tertiary": "#696257",
+     "--ns-text-disabled": "#b5b0a9",
+     "--ns-text-inverse": "#fbfaf7",
+     "--ns-border-subtle": "#e4ddd1",
+     "--ns-border-default": "#d1c9bc",
+     "--ns-border-strong": "#867f73",
+     "--ns-border-subtle-01": "#e4ddd1",
+     "--ns-border-strong-01": "#867f73",
+     "--ns-border-subtle-02": "#e4ddd1",
+     "--ns-border-strong-02": "#867f73",
+     "--ns-border-subtle-03": "#e4ddd1",
+     "--ns-border-strong-03": "#867f73",
+     "--ns-interactive-secondary-bg": "#f1eade",
+     "--ns-interactive-secondary-hover": "#e5ddd0",
+     "--ns-interactive-primary": "#d93c21",
+     "--ns-text-on-color": "#ffffff",
+     "--ns-interactive-primary-hover": "#c72808",
+     "--ns-interactive-primary-active": "#b51f00",
+     "--ns-focus-field": "#c72808",
+     "--ns-status-info": "#d83b20",
+     "--ns-text-link": "#197657",
+     "--ns-text-accent": "#197657",
+     "--ns-focus-ring": "#1e7a5a",
+     "--ns-logo-star": "#1e7a5a",
+     "--ns-chart-series-1": "#388f6d",
+     "--ns-chart-series-2": "#e5482d",
+     "--ns-chart-series-3": "#bc8b1e",
+     "--ns-chart-series-4": "#167ba8",
+     "--ns-chart-series-5": "#80796d",
+     "--ns-viz-1": "#388f6d",
+     "--ns-viz-2": "#bc8b1e",
+     "--ns-viz-4": "#e5482d",
+     "--ns-viz-7": "#167ba8",
+     "--ns-chart-ramp-from": "#e5482d",
+     "--ns-widget-bg": "#fffdfb",
+     "--ns-widget-inset": "#f7f1e6",
+     "--ns-widget-track": "#e5ddd0",
+     "--ns-widget-band": "#f1eade",
+     "--ns-widget-grid": "#d8d0c3",
+     "--ns-widget-muted": "#80796d",
+     "--ns-chart-label-text": "#696257",
+     "--ns-chart-sheen": "linear-gradient(150deg, transparent 0%, transparent 42%, color-mix(in srgb, #000000 5%, transparent) 100%)"
+    },
+    "moved": [
+     {
+      "token": "interactive-primary",
+      "seed": "#e5482d",
+      "out": "#d93c21",
+      "why": "white button label on the action color"
+     },
+     {
+      "token": "text-link",
+      "seed": "#1e7a5a",
+      "out": "#197657",
+      "why": "link text on page, tile and selected surfaces"
+     },
+     {
+      "token": "chart-series-1",
+      "seed": "#1e7a5a",
+      "out": "#388f6d",
+      "why": "text on an accent-colored tile"
+     },
+     {
+      "token": "chart-series-3",
+      "seed": "#c8962e",
+      "out": "#bc8b1e",
+      "why": "chart mark on a tile"
+     }
+    ],
+    "pairs": [
+     {
+      "fg": "text-primary",
+      "bg": "background-primary",
+      "target": 4.5,
+      "ratio": 16.7
+     },
+     {
+      "fg": "text-secondary",
+      "bg": "background-primary",
+      "target": 4.5,
+      "ratio": 7.81
+     },
+     {
+      "fg": "text-secondary",
+      "bg": "background-elevated",
+      "target": 4.5,
+      "ratio": 8.35
+     },
+     {
+      "fg": "text-on-color",
+      "bg": "interactive-primary",
+      "target": 4.5,
+      "ratio": 4.55
+     },
+     {
+      "fg": "interactive-primary",
+      "bg": "background-primary",
+      "target": 3,
+      "ratio": 4.19
+     },
+     {
+      "fg": "text-link",
+      "bg": "background-primary",
+      "target": 4.5,
+      "ratio": 5.13
+     },
+     {
+      "fg": "text-link",
+      "bg": "background-elevated",
+      "target": 4.5,
+      "ratio": 5.49
+     },
+     {
+      "fg": "focus-ring",
+      "bg": "background-primary",
+      "target": 3,
+      "ratio": 4.85
+     },
+     {
+      "fg": "logo-star",
+      "bg": "background-primary",
+      "target": 3,
+      "ratio": 4.85
+     },
+     {
+      "fg": "chart-series-1",
+      "bg": "widget-bg",
+      "target": 3,
+      "ratio": 3.89
+     },
+     {
+      "fg": "chart-series-2",
+      "bg": "widget-bg",
+      "target": 3,
+      "ratio": 3.91
+     },
+     {
+      "fg": "chart-series-3",
+      "bg": "widget-bg",
+      "target": 3,
+      "ratio": 3.02
+     },
+     {
+      "fg": "chart-series-4",
+      "bg": "widget-bg",
+      "target": 3,
+      "ratio": 4.67
+     },
+     {
+      "fg": "chart-label-text",
+      "bg": "widget-bg",
+      "target": 4.5,
+      "ratio": 5.94
+     }
+    ]
+   }
+  }
+ },
+ "pellory": {
+  "name": "Pellory",
+  "note": "Invented demo brand. A health benefits company: the mark is a P in two parts, a stem and a bowl.",
+  "display": "\"Red Hat Display\", system-ui, sans-serif",
+  "seeds": {
+   "primary": "#b8256e",
+   "accent": "#0e8c9a",
+   "support": "#5b6ee8"
+  },
+  "themes": {
+   "dark": {
+    "vars": {
+     "--ns-background-primary": "#10090b",
+     "--ns-background-secondary": "#150d10",
+     "--ns-background-surface": "#181013",
+     "--ns-background-elevated": "#241b1e",
+     "--ns-background-shell": "#150d10",
+     "--ns-background-selected": "#3f202c",
+     "--ns-background-inverse": "#fff3f7",
+     "--ns-layer-01": "#181013",
+     "--ns-layer-02": "#241b1e",
+     "--ns-layer-03": "#2c2427",
+     "--ns-field-bg": "#1f171a",
+     "--ns-field-01": "#1f171a",
+     "--ns-field-hover-01": "#271f22",
+     "--ns-layer-hover-01": "#271f22",
+     "--ns-layer-selected-01": "#3f202c",
+     "--ns-field-02": "#1f171a",
+     "--ns-field-hover-02": "#271f22",
+     "--ns-layer-hover-02": "#271f22",
+     "--ns-layer-selected-02": "#3f202c",
+     "--ns-field-03": "#1f171a",
+     "--ns-field-hover-03": "#271f22",
+     "--ns-layer-hover-03": "#271f22",
+     "--ns-layer-selected-03": "#3f202c",
+     "--ns-text-primary": "#fcf9fa",
+     "--ns-text-secondary": "#d3c7cb",
+     "--ns-text-tertiary": "#b3a7ab",
+     "--ns-text-disabled": "#706669",
+     "--ns-text-inverse": "#10090b",
+     "--ns-border-subtle": "#2f2629",
+     "--ns-border-default": "#3e3538",
+     "--ns-border-strong": "#706669",
+     "--ns-border-subtle-01": "#2f2629",
+     "--ns-border-strong-01": "#706669",
+     "--ns-border-subtle-02": "#2f2629",
+     "--ns-border-strong-02": "#706669",
+     "--ns-border-subtle-03": "#2f2629",
+     "--ns-border-strong-03": "#706669",
+     "--ns-interactive-secondary-bg": "#2a2124",
+     "--ns-interactive-secondary-hover": "#362d30",
+     "--ns-interactive-primary": "#be2c73",
+     "--ns-text-on-color": "#ffffff",
+     "--ns-interactive-primary-hover": "#ad1565",
+     "--ns-interactive-primary-active": "#9d0059",
+     "--ns-focus-field": "#ad1565",
+     "--ns-status-info": "#e14f90",
+     "--ns-text-link": "#2f9fad",
+     "--ns-text-accent": "#2f9fad",
+     "--ns-focus-ring": "#0e8c9a",
+     "--ns-logo-star": "#0e8c9a",
+     "--ns-chart-series-1": "#0e8c9a",
+     "--ns-chart-series-2": "#be2c73",
+     "--ns-chart-series-3": "#5b6ee8",
+     "--ns-chart-series-4": "#8e97e2",
+     "--ns-chart-series-5": "#9d8d92",
+     "--ns-viz-1": "#0e8c9a",
+     "--ns-viz-2": "#5b6ee8",
+     "--ns-viz-4": "#be2c73",
+     "--ns-viz-7": "#8e97e2",
+     "--ns-chart-ramp-from": "#be2c73",
+     "--ns-widget-bg": "#241b1e",
+     "--ns-widget-inset": "#0b0507",
+     "--ns-widget-track": "#1b1316",
+     "--ns-widget-band": "#1b1316",
+     "--ns-widget-grid": "#393033",
+     "--ns-widget-muted": "#9d8d92",
+     "--ns-chart-label-text": "#c9b9be"
+    },
+    "moved": [
+     {
+      "token": "text-link",
+      "seed": "#0e8c9a",
+      "out": "#2f9fad",
+      "why": "link text on page, tile and selected surfaces"
+     },
+     {
+      "token": "chart-series-2",
+      "seed": "#b8256e",
+      "out": "#be2c73",
+      "why": "chart mark on a tile"
+     }
+    ],
+    "pairs": [
+     {
+      "fg": "text-primary",
+      "bg": "background-primary",
+      "target": 4.5,
+      "ratio": 18.83
+     },
+     {
+      "fg": "text-secondary",
+      "bg": "background-primary",
+      "target": 4.5,
+      "ratio": 12.01
+     },
+     {
+      "fg": "text-secondary",
+      "bg": "background-elevated",
+      "target": 4.5,
+      "ratio": 10.24
+     },
+     {
+      "fg": "text-on-color",
+      "bg": "interactive-primary",
+      "target": 4.5,
+      "ratio": 5.53
+     },
+     {
+      "fg": "interactive-primary",
+      "bg": "background-primary",
+      "target": 3,
+      "ratio": 3.56
+     },
+     {
+      "fg": "text-link",
+      "bg": "background-primary",
+      "target": 4.5,
+      "ratio": 6.27
+     },
+     {
+      "fg": "text-link",
+      "bg": "background-elevated",
+      "target": 4.5,
+      "ratio": 5.34
+     },
+     {
+      "fg": "focus-ring",
+      "bg": "background-primary",
+      "target": 3,
+      "ratio": 4.91
+     },
+     {
+      "fg": "logo-star",
+      "bg": "background-primary",
+      "target": 3,
+      "ratio": 4.91
+     },
+     {
+      "fg": "chart-series-1",
+      "bg": "widget-bg",
+      "target": 3,
+      "ratio": 4.19
+     },
+     {
+      "fg": "chart-series-2",
+      "bg": "widget-bg",
+      "target": 3,
+      "ratio": 3.04
+     },
+     {
+      "fg": "chart-series-3",
+      "bg": "widget-bg",
+      "target": 3,
+      "ratio": 3.87
+     },
+     {
+      "fg": "chart-series-4",
+      "bg": "widget-bg",
+      "target": 3,
+      "ratio": 6.14
+     },
+     {
+      "fg": "chart-label-text",
+      "bg": "widget-bg",
+      "target": 4.5,
+      "ratio": 8.93
+     }
+    ]
+   },
+   "light": {
+    "vars": {
+     "--ns-background-primary": "#fff2f6",
+     "--ns-background-secondary": "#faecf0",
+     "--ns-background-surface": "#fffbfc",
+     "--ns-background-elevated": "#fffdfe",
+     "--ns-background-shell": "#f9e9ee",
+     "--ns-background-selected": "#ffe2ec",
+     "--ns-background-inverse": "#140d10",
+     "--ns-layer-01": "#fffbfc",
+     "--ns-layer-02": "#fffdfe",
+     "--ns-layer-03": "#faecf0",
+     "--ns-field-bg": "#f8eaef",
+     "--ns-field-01": "#f8eaef",
+     "--ns-field-hover-01": "#f1e2e6",
+     "--ns-layer-hover-01": "#f1e2e6",
+     "--ns-layer-selected-01": "#ffe2ec",
+     "--ns-field-02": "#f8eaef",
+     "--ns-field-hover-02": "#f1e2e6",
+     "--ns-layer-hover-02": "#f1e2e6",
+     "--ns-layer-selected-02": "#ffe2ec",
+     "--ns-field-03": "#f8eaef",
+     "--ns-field-hover-03": "#f1e2e6",
+     "--ns-layer-hover-03": "#f1e2e6",
+     "--ns-layer-selected-03": "#ffe2ec",
+     "--ns-text-primary": "#1e1216",
+     "--ns-text-secondary": "#57494d",
+     "--ns-text-tertiary": "#6d5f63",
+     "--ns-text-disabled": "#b8aeb1",
+     "--ns-text-inverse": "#fcf9fa",
+     "--ns-border-subtle": "#e9d9de",
+     "--ns-border-default": "#d6c5cb",
+     "--ns-border-strong": "#8b7b80",
+     "--ns-border-subtle-01": "#e9d9de",
+     "--ns-border-strong-01": "#8b7b80",
+     "--ns-border-subtle-02": "#e9d9de",
+     "--ns-border-strong-02": "#8b7b80",
+     "--ns-border-subtle-03": "#e9d9de",
+     "--ns-border-strong-03": "#8b7b80",
+     "--ns-interactive-secondary-bg": "#f6e6eb",
+     "--ns-interactive-secondary-hover": "#ead9de",
+     "--ns-interactive-primary": "#b8256e",
+     "--ns-text-on-color": "#ffffff",
+     "--ns-interactive-primary-hover": "#a70a60",
+     "--ns-interactive-primary-active": "#950054",
+     "--ns-focus-field": "#a70a60",
+     "--ns-status-info": "#b8256e",
+     "--ns-text-link": "#007480",
+     "--ns-text-accent": "#007480",
+     "--ns-focus-ring": "#0e8c9a",
+     "--ns-logo-star": "#0e8c9a",
+     "--ns-chart-series-1": "#0e8c9a",
+     "--ns-chart-series-2": "#b8256e",
+     "--ns-chart-series-3": "#5b6ee8",
+     "--ns-chart-series-4": "#626ab1",
+     "--ns-chart-series-5": "#85767b",
+     "--ns-viz-1": "#0e8c9a",
+     "--ns-viz-2": "#5b6ee8",
+     "--ns-viz-4": "#b8256e",
+     "--ns-viz-7": "#626ab1",
+     "--ns-chart-ramp-from": "#b8256e",
+     "--ns-widget-bg": "#fffdfe",
+     "--ns-widget-inset": "#fbeef2",
+     "--ns-widget-track": "#ead9de",
+     "--ns-widget-band": "#f6e6eb",
+     "--ns-widget-grid": "#ddccd1",
+     "--ns-widget-muted": "#85767b",
+     "--ns-chart-label-text": "#6d5f63",
+     "--ns-chart-sheen": "linear-gradient(150deg, transparent 0%, transparent 42%, color-mix(in srgb, #000000 5%, transparent) 100%)"
+    },
+    "moved": [
+     {
+      "token": "text-link",
+      "seed": "#0e8c9a",
+      "out": "#007480",
+      "why": "link text on page, tile and selected surfaces"
+     }
+    ],
+    "pairs": [
+     {
+      "fg": "text-primary",
+      "bg": "background-primary",
+      "target": 4.5,
+      "ratio": 16.72
+     },
+     {
+      "fg": "text-secondary",
+      "bg": "background-primary",
+      "target": 4.5,
+      "ratio": 7.82
+     },
+     {
+      "fg": "text-secondary",
+      "bg": "background-elevated",
+      "target": 4.5,
+      "ratio": 8.41
+     },
+     {
+      "fg": "text-on-color",
+      "bg": "interactive-primary",
+      "target": 4.5,
+      "ratio": 5.95
+     },
+     {
+      "fg": "interactive-primary",
+      "bg": "background-primary",
+      "target": 3,
+      "ratio": 5.47
+     },
+     {
+      "fg": "text-link",
+      "bg": "background-primary",
+      "target": 4.5,
+      "ratio": 5.06
+     },
+     {
+      "fg": "text-link",
+      "bg": "background-elevated",
+      "target": 4.5,
+      "ratio": 5.44
+     },
+     {
+      "fg": "focus-ring",
+      "bg": "background-primary",
+      "target": 3,
+      "ratio": 3.68
+     },
+     {
+      "fg": "logo-star",
+      "bg": "background-primary",
+      "target": 3,
+      "ratio": 3.68
+     },
+     {
+      "fg": "chart-series-1",
+      "bg": "widget-bg",
+      "target": 3,
+      "ratio": 3.96
+     },
+     {
+      "fg": "chart-series-2",
+      "bg": "widget-bg",
+      "target": 3,
+      "ratio": 5.88
+     },
+     {
+      "fg": "chart-series-3",
+      "bg": "widget-bg",
+      "target": 3,
+      "ratio": 4.28
+     },
+     {
+      "fg": "chart-series-4",
+      "bg": "widget-bg",
+      "target": 3,
+      "ratio": 4.92
+     },
+     {
+      "fg": "chart-label-text",
+      "bg": "widget-bg",
+      "target": 4.5,
+      "ratio": 5.98
+     }
+    ]
+   }
+  }
+ }
+}

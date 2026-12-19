@@ -169,7 +169,7 @@
 /* KPI tile */
 .ns-kpi { background: var(--ns-background-elevated); border-radius: var(--ns-radius-lg); padding: var(--ns-space-6); display: grid; gap: var(--ns-space-2); }
 .ns-kpi__label { font: 700 var(--ns-type-overline-size)/1 var(--ns-font-sans); letter-spacing: var(--ns-type-overline-tracking); text-transform: uppercase; color: var(--ns-text-tertiary); }
-.ns-kpi__value { font: 800 var(--ns-type-heading1-size)/1.1 var(--ns-font-sans); letter-spacing: -0.5px; }
+.ns-kpi__value { font: 800 var(--ns-type-heading1-size)/1.1 var(--ns-font-display); letter-spacing: -0.5px; }
 .ns-kpi__delta { font: 600 var(--ns-type-caption-size)/1 var(--ns-font-mono); color: var(--ns-status-success); }
 .ns-kpi__delta.is-down { color: var(--ns-status-error); }
 

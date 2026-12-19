@@ -1,6 +1,6 @@
 {
  "file": "VZxmDNQiosTN6gqnvEQ65Z",
- "captured": "2026-11-22 after the audit-fixes sync (every COLOR and FLOAT variable; checked against the live file by per-collection hash)",
+ "captured": "2026-12-18 after the brand modes were added (Easting and Pellory, Dark and Light)",
  "collections": {
   "Primitives / Colors": {
    "modes": [
@@ -229,358 +229,642 @@
    "modes": [
     "Dark",
     "Light",
-    "High Contrast"
+    "High Contrast",
+    "Easting Dark",
+    "Easting Light",
+    "Pellory Dark",
+    "Pellory Light"
    ],
    "vars": {
     "background/primary": {
      "Dark": "#05050f",
      "Light": "#ffffff",
-     "High Contrast": "#05050f"
+     "High Contrast": "#05050f",
+     "Easting Dark": "#0e0b05",
+     "Easting Light": "#fbf5ea",
+     "Pellory Dark": "#10090b",
+     "Pellory Light": "#fff2f6"
     },
     "background/secondary": {
      "Dark": "#0b0b16",
      "Light": "#f5f5ff",
-     "High Contrast": "#05050f"
+     "High Contrast": "#05050f",
+     "Easting Dark": "#130f08",
+     "Easting Light": "#f6efe4",
+     "Pellory Dark": "#150d10",
+     "Pellory Light": "#faecf0"
     },
     "background/surface": {
      "Dark": "#0e0e18",
      "Light": "#ffffff",
-     "High Contrast": "#05050f"
+     "High Contrast": "#05050f",
+     "Easting Dark": "#16120c",
+     "Easting Light": "#fffcf7",
+     "Pellory Dark": "#181013",
+     "Pellory Light": "#fffbfc"
     },
     "background/elevated": {
      "Dark": "#191932",
      "Light": "#ffffff",
-     "High Contrast": "#05050f"
+     "High Contrast": "#05050f",
+     "Easting Dark": "#211d17",
+     "Easting Light": "#fffdfb",
+     "Pellory Dark": "#241b1e",
+     "Pellory Light": "#fffdfe"
     },
     "text/primary": {
      "Dark": "#ffffff",
      "Light": "#05050f",
-     "High Contrast": "#ffffff"
+     "High Contrast": "#ffffff",
+     "Easting Dark": "#fbfaf7",
+     "Easting Light": "#1b150b",
+     "Pellory Dark": "#fcf9fa",
+     "Pellory Light": "#1e1216"
     },
     "text/secondary": {
      "Dark": "#a9a9b7",
      "Light": "#40404a",
-     "High Contrast": "#ffffff"
+     "High Contrast": "#ffffff",
+     "Easting Dark": "#cfcac1",
+     "Easting Light": "#534c41",
+     "Pellory Dark": "#d3c7cb",
+     "Pellory Light": "#57494d"
     },
     "text/tertiary": {
      "Dark": "#8a8a98",
      "Light": "#5b5b65",
-     "High Contrast": "#ffffff"
+     "High Contrast": "#ffffff",
+     "Easting Dark": "#afaaa1",
+     "Easting Light": "#696257",
+     "Pellory Dark": "#b3a7ab",
+     "Pellory Light": "#6d5f63"
     },
     "text/disabled": {
      "Dark": "#5b5b65",
      "Light": "#a9a9b7",
-     "High Contrast": "#a9a9b7"
+     "High Contrast": "#a9a9b7",
+     "Easting Dark": "#6d6860",
+     "Easting Light": "#b5b0a9",
+     "Pellory Dark": "#706669",
+     "Pellory Light": "#b8aeb1"
     },
     "text/inverse": {
      "Dark": "#05050f",
      "Light": "#ffffff",
-     "High Contrast": "#05050f"
+     "High Contrast": "#05050f",
+     "Easting Dark": "#0e0b05",
+     "Easting Light": "#fbfaf7",
+     "Pellory Dark": "#10090b",
+     "Pellory Light": "#fcf9fa"
     },
     "border/default": {
      "Dark": "#2c2c35",
      "Light": "#a9a9b7",
-     "High Contrast": "#ffffff"
+     "High Contrast": "#ffffff",
+     "Easting Dark": "#3c3730",
+     "Easting Light": "#d1c9bc",
+     "Pellory Dark": "#3e3538",
+     "Pellory Light": "#d6c5cb"
     },
     "border/subtle": {
      "Dark": "#1e1e24",
      "Light": "#d0d0da",
-     "High Contrast": "#ffffff"
+     "High Contrast": "#ffffff",
+     "Easting Dark": "#2c2821",
+     "Easting Light": "#e4ddd1",
+     "Pellory Dark": "#2f2629",
+     "Pellory Light": "#e9d9de"
     },
     "border/strong": {
      "Dark": "#5b5b65",
      "Light": "#70707c",
-     "High Contrast": "#ffffff"
+     "High Contrast": "#ffffff",
+     "Easting Dark": "#6d6860",
+     "Easting Light": "#867f73",
+     "Pellory Dark": "#706669",
+     "Pellory Light": "#8b7b80"
     },
     "accent/blue": {
      "Dark": "#023aff",
      "Light": "#023aff",
-     "High Contrast": "#023aff"
+     "High Contrast": "#023aff",
+     "Easting Dark": "#023aff",
+     "Easting Light": "#023aff",
+     "Pellory Dark": "#023aff",
+     "Pellory Light": "#023aff"
     },
     "accent/purple": {
      "Dark": "#991bfa",
      "Light": "#991bfa",
-     "High Contrast": "#991bfa"
+     "High Contrast": "#991bfa",
+     "Easting Dark": "#991bfa",
+     "Easting Light": "#991bfa",
+     "Pellory Dark": "#991bfa",
+     "Pellory Light": "#991bfa"
     },
     "accent/teal": {
      "Dark": "#01f1e3",
      "Light": "#01f1e3",
-     "High Contrast": "#01f1e3"
+     "High Contrast": "#01f1e3",
+     "Easting Dark": "#01f1e3",
+     "Easting Light": "#01f1e3",
+     "Pellory Dark": "#01f1e3",
+     "Pellory Light": "#01f1e3"
     },
     "accent/green": {
      "Dark": "#5eff5a",
      "Light": "#5eff5a",
-     "High Contrast": "#5eff5a"
+     "High Contrast": "#5eff5a",
+     "Easting Dark": "#5eff5a",
+     "Easting Light": "#5eff5a",
+     "Pellory Dark": "#5eff5a",
+     "Pellory Light": "#5eff5a"
     },
     "accent/red": {
      "Dark": "#ff2d2e",
      "Light": "#ff2d2e",
-     "High Contrast": "#ff2d2e"
+     "High Contrast": "#ff2d2e",
+     "Easting Dark": "#ff2d2e",
+     "Easting Light": "#ff2d2e",
+     "Pellory Dark": "#ff2d2e",
+     "Pellory Light": "#ff2d2e"
     },
     "accent/yellow": {
      "Dark": "#ffa63f",
      "Light": "#ffa63f",
-     "High Contrast": "#ffa63f"
+     "High Contrast": "#ffa63f",
+     "Easting Dark": "#ffa63f",
+     "Easting Light": "#ffa63f",
+     "Pellory Dark": "#ffa63f",
+     "Pellory Light": "#ffa63f"
     },
     "status/success": {
      "Dark": "#5eff5a",
      "Light": "#267000",
-     "High Contrast": "#5eff5a"
+     "High Contrast": "#5eff5a",
+     "Easting Dark": "#5eff5a",
+     "Easting Light": "#267000",
+     "Pellory Dark": "#5eff5a",
+     "Pellory Light": "#267000"
     },
     "status/warning": {
      "Dark": "#ffa63f",
      "Light": "#944e00",
-     "High Contrast": "#ffa63f"
+     "High Contrast": "#ffa63f",
+     "Easting Dark": "#ffa63f",
+     "Easting Light": "#944e00",
+     "Pellory Dark": "#ffa63f",
+     "Pellory Light": "#944e00"
     },
     "status/error": {
      "Dark": "#ff2069",
      "Light": "#b80028",
-     "High Contrast": "#ff2d2e"
+     "High Contrast": "#ff2d2e",
+     "Easting Dark": "#ff2069",
+     "Easting Light": "#b80028",
+     "Pellory Dark": "#ff2069",
+     "Pellory Light": "#b80028"
     },
     "status/info": {
      "Dark": "#4d7cff",
      "Light": "#023aff",
-     "High Contrast": "#4d7cff"
+     "High Contrast": "#4d7cff",
+     "Easting Dark": "#eb4e33",
+     "Easting Light": "#d83b20",
+     "Pellory Dark": "#e14f90",
+     "Pellory Light": "#b8256e"
     },
     "background/selected": {
      "Dark": "#16163a",
      "Light": "#e8edff",
-     "High Contrast": "#1e1e24"
+     "High Contrast": "#1e1e24",
+     "Easting Dark": "#41211b",
+     "Easting Light": "#ffe4de",
+     "Pellory Dark": "#3f202c",
+     "Pellory Light": "#ffe2ec"
     },
     "interactive/primary": {
      "Dark": "#023aff",
      "Light": "#023aff",
-     "High Contrast": "#2858ff"
+     "High Contrast": "#2858ff",
+     "Easting Dark": "#d93c21",
+     "Easting Light": "#d93c21",
+     "Pellory Dark": "#be2c73",
+     "Pellory Light": "#b8256e"
     },
     "interactive/primary-hover": {
      "Dark": "#3506ef",
      "Light": "#3506ef",
-     "High Contrast": "#3506ef"
+     "High Contrast": "#3506ef",
+     "Easting Dark": "#c72808",
+     "Easting Light": "#c72808",
+     "Pellory Dark": "#ad1565",
+     "Pellory Light": "#a70a60"
     },
     "interactive/primary-active": {
      "Dark": "#022ecc",
      "Light": "#022ecc",
-     "High Contrast": "#022ecc"
+     "High Contrast": "#022ecc",
+     "Easting Dark": "#b51f00",
+     "Easting Light": "#b51f00",
+     "Pellory Dark": "#9d0059",
+     "Pellory Light": "#950054"
     },
     "focus/ring": {
      "Dark": "#01f1e3",
      "Light": "#006b65",
-     "High Contrast": "#ffa63f"
+     "High Contrast": "#ffa63f",
+     "Easting Dark": "#1e7a5a",
+     "Easting Light": "#1e7a5a",
+     "Pellory Dark": "#0e8c9a",
+     "Pellory Light": "#0e8c9a"
     },
     "text/on-color": {
      "Dark": "#ffffff",
      "Light": "#ffffff",
-     "High Contrast": "#ffffff"
+     "High Contrast": "#ffffff",
+     "Easting Dark": "#ffffff",
+     "Easting Light": "#ffffff",
+     "Pellory Dark": "#ffffff",
+     "Pellory Light": "#ffffff"
     },
     "widget/bg": {
      "Dark": "#191932",
      "Light": "#ffffff",
-     "High Contrast": "#191932"
+     "High Contrast": "#191932",
+     "Easting Dark": "#211d17",
+     "Easting Light": "#fffdfb",
+     "Pellory Dark": "#241b1e",
+     "Pellory Light": "#fffdfe"
     },
     "widget/inset": {
      "Dark": "#05050f",
      "Light": "#f5f5ff",
-     "High Contrast": "#000000"
+     "High Contrast": "#000000",
+     "Easting Dark": "#090602",
+     "Easting Light": "#f7f1e6",
+     "Pellory Dark": "#0b0507",
+     "Pellory Light": "#fbeef2"
     },
     "widget/track": {
      "Dark": "#0e0e22",
      "Light": "#e6e6f2",
-     "High Contrast": "#2c2c35"
+     "High Contrast": "#2c2c35",
+     "Easting Dark": "#19150f",
+     "Easting Light": "#e5ddd0",
+     "Pellory Dark": "#1b1316",
+     "Pellory Light": "#ead9de"
     },
     "widget/band": {
      "Dark": "#12122a",
      "Light": "#f3f3fb",
-     "High Contrast": "#1e1e24"
+     "High Contrast": "#1e1e24",
+     "Easting Dark": "#19150f",
+     "Easting Light": "#f1eade",
+     "Pellory Dark": "#1b1316",
+     "Pellory Light": "#f6e6eb"
     },
     "widget/grid": {
      "Dark": "#2a2a4a",
      "Light": "#dcdcea",
-     "High Contrast": "#5b5b65"
+     "High Contrast": "#5b5b65",
+     "Easting Dark": "#36322b",
+     "Easting Light": "#d8d0c3",
+     "Pellory Dark": "#393033",
+     "Pellory Light": "#ddccd1"
     },
     "widget/muted": {
      "Dark": "#6a6a9f",
      "Light": "#5a5a8f",
-     "High Contrast": "#d0d0da"
+     "High Contrast": "#d0d0da",
+     "Easting Dark": "#989185",
+     "Easting Light": "#80796d",
+     "Pellory Dark": "#9d8d92",
+     "Pellory Light": "#85767b"
     },
     "viz/1": {
      "Dark": "#01f1e3",
      "Light": "#00a097",
-     "High Contrast": "#01f1e3"
+     "High Contrast": "#01f1e3",
+     "Easting Dark": "#318868",
+     "Easting Light": "#388f6d",
+     "Pellory Dark": "#0e8c9a",
+     "Pellory Light": "#0e8c9a"
     },
     "viz/2": {
      "Dark": "#991bfa",
      "Light": "#991bfa",
-     "High Contrast": "#b45cff"
+     "High Contrast": "#b45cff",
+     "Easting Dark": "#c8962e",
+     "Easting Light": "#bc8b1e",
+     "Pellory Dark": "#5b6ee8",
+     "Pellory Light": "#5b6ee8"
     },
     "viz/3": {
      "Dark": "#ffa63f",
      "Light": "#ffa63f",
-     "High Contrast": "#ffa63f"
+     "High Contrast": "#ffa63f",
+     "Easting Dark": "#ffa63f",
+     "Easting Light": "#ffa63f",
+     "Pellory Dark": "#ffa63f",
+     "Pellory Light": "#ffa63f"
     },
     "viz/4": {
      "Dark": "#2858ff",
      "Light": "#023aff",
-     "High Contrast": "#4d7cff"
+     "High Contrast": "#4d7cff",
+     "Easting Dark": "#e5482d",
+     "Easting Light": "#e5482d",
+     "Pellory Dark": "#be2c73",
+     "Pellory Light": "#b8256e"
     },
     "viz/5": {
      "Dark": "#5eff5a",
      "Light": "#5eff5a",
-     "High Contrast": "#5eff5a"
+     "High Contrast": "#5eff5a",
+     "Easting Dark": "#5eff5a",
+     "Easting Light": "#5eff5a",
+     "Pellory Dark": "#5eff5a",
+     "Pellory Light": "#5eff5a"
     },
     "viz/6": {
      "Dark": "#ff2069",
      "Light": "#ff2069",
-     "High Contrast": "#ff5c8d"
+     "High Contrast": "#ff5c8d",
+     "Easting Dark": "#ff2069",
+     "Easting Light": "#ff2069",
+     "Pellory Dark": "#ff2069",
+     "Pellory Light": "#ff2069"
     },
     "viz/7": {
      "Dark": "#7844f9",
      "Light": "#4807ea",
-     "High Contrast": "#8855e8"
+     "High Contrast": "#8855e8",
+     "Easting Dark": "#50a9d9",
+     "Easting Light": "#167ba8",
+     "Pellory Dark": "#8e97e2",
+     "Pellory Light": "#626ab1"
     },
     "chart/label-text": {
      "Dark": "#8f8fc0",
      "Light": "#5a5a8f",
-     "High Contrast": "#d0d0da"
+     "High Contrast": "#d0d0da",
+     "Easting Dark": "#c4bdb0",
+     "Easting Light": "#696257",
+     "Pellory Dark": "#c9b9be",
+     "Pellory Light": "#6d5f63"
     },
     "chart/series-1": {
      "Dark": "#01f1e3",
      "Light": "#00a097",
-     "High Contrast": "#01f1e3"
+     "High Contrast": "#01f1e3",
+     "Easting Dark": "#318868",
+     "Easting Light": "#388f6d",
+     "Pellory Dark": "#0e8c9a",
+     "Pellory Light": "#0e8c9a"
     },
     "chart/series-2": {
      "Dark": "#2858ff",
      "Light": "#023aff",
-     "High Contrast": "#2858ff"
+     "High Contrast": "#2858ff",
+     "Easting Dark": "#e5482d",
+     "Easting Light": "#e5482d",
+     "Pellory Dark": "#be2c73",
+     "Pellory Light": "#b8256e"
     },
     "chart/series-3": {
      "Dark": "#991bfa",
      "Light": "#991bfa",
-     "High Contrast": "#991bfa"
+     "High Contrast": "#991bfa",
+     "Easting Dark": "#c8962e",
+     "Easting Light": "#bc8b1e",
+     "Pellory Dark": "#5b6ee8",
+     "Pellory Light": "#5b6ee8"
     },
     "chart/series-4": {
      "Dark": "#7844f9",
      "Light": "#4807ea",
-     "High Contrast": "#7844f9"
+     "High Contrast": "#7844f9",
+     "Easting Dark": "#50a9d9",
+     "Easting Light": "#167ba8",
+     "Pellory Dark": "#8e97e2",
+     "Pellory Light": "#626ab1"
     },
     "chart/series-5": {
      "Dark": "#6a6a9f",
      "Light": "#5a5a8f",
-     "High Contrast": "#6a6a9f"
+     "High Contrast": "#6a6a9f",
+     "Easting Dark": "#989185",
+     "Easting Light": "#80796d",
+     "Pellory Dark": "#9d8d92",
+     "Pellory Light": "#85767b"
     },
     "chart/track": {
      "Dark": "#0e0e22",
      "Light": "#e6e6f2",
-     "High Contrast": "#2c2c35"
+     "High Contrast": "#2c2c35",
+     "Easting Dark": "#19150f",
+     "Easting Light": "#e5ddd0",
+     "Pellory Dark": "#1b1316",
+     "Pellory Light": "#ead9de"
     },
     "chart/target": {
      "Dark": "#ffffff",
      "Light": "#05050f",
-     "High Contrast": "#ffffff"
+     "High Contrast": "#ffffff",
+     "Easting Dark": "#fbfaf7",
+     "Easting Light": "#1b150b",
+     "Pellory Dark": "#fcf9fa",
+     "Pellory Light": "#1e1216"
     },
     "background/shell": {
      "Dark": "#0c0c14",
      "Light": "#fafaff",
-     "High Contrast": "#05050f"
+     "High Contrast": "#05050f",
+     "Easting Dark": "#130f09",
+     "Easting Light": "#f4ede1",
+     "Pellory Dark": "#150d10",
+     "Pellory Light": "#f9e9ee"
     },
     "background/hover": {
      "Dark": "#ffffff0d",
      "Light": "#05050f0a",
-     "High Contrast": "#ffffff0d"
+     "High Contrast": "#ffffff0d",
+     "Easting Dark": "#ffffff0d",
+     "Easting Light": "#05050f0a",
+     "Pellory Dark": "#ffffff0d",
+     "Pellory Light": "#05050f0a"
     },
     "background/inverse": {
      "Dark": "#ffffff",
      "Light": "#05050f",
-     "High Contrast": "#ffffff"
+     "High Contrast": "#ffffff",
+     "Easting Dark": "#fcf6ec",
+     "Easting Light": "#120f09",
+     "Pellory Dark": "#fff3f7",
+     "Pellory Light": "#140d10"
     },
     "text/link": {
      "Dark": "#01f1e3",
      "Light": "#006b65",
-     "High Contrast": "#01f1e3"
+     "High Contrast": "#01f1e3",
+     "Easting Dark": "#4aa07e",
+     "Easting Light": "#197657",
+     "Pellory Dark": "#2f9fad",
+     "Pellory Light": "#007480"
     },
     "text/accent": {
      "Dark": "#01f1e3",
      "Light": "#006b65",
-     "High Contrast": "#01f1e3"
+     "High Contrast": "#01f1e3",
+     "Easting Dark": "#4aa07e",
+     "Easting Light": "#197657",
+     "Pellory Dark": "#2f9fad",
+     "Pellory Light": "#007480"
     },
     "status/success-bg": {
      "Dark": "#5eff5a14",
      "Light": "#73be031a",
-     "High Contrast": "#5eff5a14"
+     "High Contrast": "#5eff5a14",
+     "Easting Dark": "#5eff5a14",
+     "Easting Light": "#73be031a",
+     "Pellory Dark": "#5eff5a14",
+     "Pellory Light": "#73be031a"
     },
     "status/warning-bg": {
      "Dark": "#ffa63f14",
      "Light": "#ffa63f1f",
-     "High Contrast": "#ffa63f14"
+     "High Contrast": "#ffa63f14",
+     "Easting Dark": "#ffa63f14",
+     "Easting Light": "#ffa63f1f",
+     "Pellory Dark": "#ffa63f14",
+     "Pellory Light": "#ffa63f1f"
     },
     "status/error-bg": {
      "Dark": "#ff206914",
      "Light": "#ff2d2e14",
-     "High Contrast": "#ff206914"
+     "High Contrast": "#ff206914",
+     "Easting Dark": "#ff206914",
+     "Easting Light": "#ff2d2e14",
+     "Pellory Dark": "#ff206914",
+     "Pellory Light": "#ff2d2e14"
     },
     "status/info-bg": {
      "Dark": "#023aff1f",
      "Light": "#023aff12",
-     "High Contrast": "#023aff1f"
+     "High Contrast": "#023aff1f",
+     "Easting Dark": "#023aff1f",
+     "Easting Light": "#023aff12",
+     "Pellory Dark": "#023aff1f",
+     "Pellory Light": "#023aff12"
     },
     "field/bg": {
      "Dark": "#121216",
      "Light": "#f5f5ff",
-     "High Contrast": "#05050f"
+     "High Contrast": "#05050f",
+     "Easting Dark": "#1d1912",
+     "Easting Light": "#f4eee3",
+     "Pellory Dark": "#1f171a",
+     "Pellory Light": "#f8eaef"
     },
     "focus/field": {
      "Dark": "#3506ef",
      "Light": "#3506ef",
-     "High Contrast": "#3506ef"
+     "High Contrast": "#3506ef",
+     "Easting Dark": "#c72808",
+     "Easting Light": "#c72808",
+     "Pellory Dark": "#ad1565",
+     "Pellory Light": "#a70a60"
     },
     "interactive/secondary": {
      "Dark": "#991bfa",
      "Light": "#991bfa",
-     "High Contrast": "#991bfa"
+     "High Contrast": "#991bfa",
+     "Easting Dark": "#991bfa",
+     "Easting Light": "#991bfa",
+     "Pellory Dark": "#991bfa",
+     "Pellory Light": "#991bfa"
     },
     "interactive/secondary-bg": {
      "Dark": "#1e1e24",
      "Light": "#f5f5ff",
-     "High Contrast": "#1e1e24"
+     "High Contrast": "#1e1e24",
+     "Easting Dark": "#27231c",
+     "Easting Light": "#f1eade",
+     "Pellory Dark": "#2a2124",
+     "Pellory Light": "#f6e6eb"
     },
     "interactive/secondary-hover": {
      "Dark": "#2c2c35",
      "Light": "#d0d0da",
-     "High Contrast": "#2c2c35"
+     "High Contrast": "#2c2c35",
+     "Easting Dark": "#343028",
+     "Easting Light": "#e5ddd0",
+     "Pellory Dark": "#362d30",
+     "Pellory Light": "#ead9de"
     },
     "interactive/ghost-hover": {
      "Dark": "#ffffff12",
      "Light": "#05050f0d",
-     "High Contrast": "#ffffff12"
+     "High Contrast": "#ffffff12",
+     "Easting Dark": "#ffffff12",
+     "Easting Light": "#05050f0d",
+     "Pellory Dark": "#ffffff12",
+     "Pellory Light": "#05050f0d"
     },
     "chart/trend-text": {
      "Dark": "#5eff5a",
      "Light": "#2a7a00",
-     "High Contrast": "#5eff5a"
+     "High Contrast": "#5eff5a",
+     "Easting Dark": "#5eff5a",
+     "Easting Light": "#2a7a00",
+     "Pellory Dark": "#5eff5a",
+     "Pellory Light": "#2a7a00"
     },
     "chart/marker": {
      "Dark": "#5050ff",
      "Light": "#5050ff",
-     "High Contrast": "#5050ff"
+     "High Contrast": "#5050ff",
+     "Easting Dark": "#5050ff",
+     "Easting Light": "#5050ff",
+     "Pellory Dark": "#5050ff",
+     "Pellory Light": "#5050ff"
     },
     "interactive/danger": {
      "Dark": "#cc1a54",
      "Light": "#930020",
-     "High Contrast": "#cc2425"
+     "High Contrast": "#cc2425",
+     "Easting Dark": "#cc1a54",
+     "Easting Light": "#930020",
+     "Pellory Dark": "#cc1a54",
+     "Pellory Light": "#930020"
     },
     "interactive/danger-hover": {
      "Dark": "#b8174c",
      "Light": "#84001d",
-     "High Contrast": "#b82021"
+     "High Contrast": "#b82021",
+     "Easting Dark": "#b8174c",
+     "Easting Light": "#84001d",
+     "Pellory Dark": "#b8174c",
+     "Pellory Light": "#84001d"
     },
     "interactive/danger-active": {
      "Dark": "#a31443",
      "Light": "#76001a",
-     "High Contrast": "#a31d1d"
+     "High Contrast": "#a31d1d",
+     "Easting Dark": "#a31443",
+     "Easting Light": "#76001a",
+     "Pellory Dark": "#a31443",
+     "Pellory Light": "#76001a"
     },
     "logo/star": {
      "Dark": "#27bdfa",
      "Light": "#023aff",
-     "High Contrast": "#27bdfa"
+     "High Contrast": "#27bdfa",
+     "Easting Dark": "#1e7a5a",
+     "Easting Light": "#1e7a5a",
+     "Pellory Dark": "#0e8c9a",
+     "Pellory Light": "#0e8c9a"
     }
    }
   },

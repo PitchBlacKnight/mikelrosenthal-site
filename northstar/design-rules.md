@@ -10,6 +10,15 @@ The main rules file. Read it first. Code is the source of truth; Figma is synced
 - Edit Figma in place. Never rebuild a variable set or component set from scratch (a rebuild such as `buildSet` deletes pages). Archive or hide instead of deleting.
 - Open Sans is the type family everywhere (JetBrains Mono for code).
 
+## Brands
+
+- A brand pack (`js/brands.js`) holds a logo, one to three seed colors and a display face. `node tools/brand-build.mjs` writes `css/brands.css` and `tokens/brands.json` and fails if a generated pair misses WCAG 2.2 AA. Never edit `css/brands.css` by hand.
+- A pack re-values existing semantic roles for Dark and Light. It adds no token names. High Contrast and the status colors are the same for every brand.
+- NorthStar is the system; brands are optional extras, off by default. Turn one on with `data-brand="<id>"` on `<html>` and off by removing it. Draw the logo only with `NS.logoSvg` and `NS.wordmarkSvg`, which follow the brand.
+- Display type (weight 800) uses `--ns-font-display`. A pack may set it; body text stays Open Sans in every brand.
+- Layout, spacing, radius, components and chart structure never change per brand.
+- In Figma a brand is a mode pair in Semantic / Colors (`<Brand> Dark`, `<Brand> Light`) plus a variant of the Logo set. `tools/token-drift.mjs` compares those modes with `css/brands.css`, so after changing a pack: rebuild, update the Figma modes, refresh the snapshot.
+
 ## Token tiers
 
 - **Figma:** two tiers. Primitives (raw ramps and values) and Semantic (roles, with modes for theme and density).
@@ -36,7 +45,7 @@ The task table and the deprecated list are generated into `agent/northstar.md` (
 - No purple for pressed or selected states. No teal for selection.
 - No borrowed chart or palette colors to mean success, warning or error.
 - Never remove the focus ring.
-- No fonts other than Open Sans (and JetBrains Mono for code). Weights 400, 600 and 700; 800 only for display type (see Type).
+- No fonts other than Open Sans (and JetBrains Mono for code), except the display face a brand pack sets through `--ns-font-display`. Weights 400, 600 and 700; 800 only for display type (see Type).
 - No raw `z-index` of 10 or more and no raw durations: use `--ns-z-*` and `--ns-duration-*`.
 - No radius outside `--ns-radius-*`, except `50%` for circles.
 - Do not edit `agent/*` by hand; run `node tools/agent-export.mjs`.

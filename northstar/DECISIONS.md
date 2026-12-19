@@ -149,6 +149,25 @@ Each entry: the problem, options rejected and why, what was tested, what shipped
 
 **Ship.** Committed on branch `chart-gaps`. Not merged, pushed or deployed. Before publishing: the case study counter says 58 components (now 65), and the Figma builder needs `da` (dash) support when these sets are synced.
 
+## 2026-11-20 · Brand and Advertising module, Phase 1: plan and eight directions (exploration only)
+
+**Define.** One brand pack (logo, one to three seed colors, an optional display face, copy strings) should rebrand the docs, components, charts, dashboards and an ad campaign. Phase 1 had to prove that on a side page and show eight campaign directions to pick from, each as a feed ad, a square and a docs page header, in NorthStar and in one invented second brand. Six defaults shown on 2026-11-20 were not changed, so they are in force (listed in `explorations/brand-directions/plan.html`).
+
+**Build.** `explorations/brand-directions/` only; nothing in the published site, the shipped tokens or Figma changed. `brand.js` is the pack format and a generator: it works in OKLCH, re-values existing semantic tokens per theme, moves a seed's lightness until its pair holds WCAG 2.2 AA and logs each move. `directions.js` renders the eight directions from live parts (tiles and charts from `js/dashboards.js`, components from `css/components.css`, the logo slot), so no artboard is a screenshot. Easting is the invented demo pack: vermilion, survey green and ochre seeds, Besley as the display face, the map triangulation symbol as the mark. Directions: Assembly, Seam, One tile, Fan deck, Line map, Spec plate, Broadsheet, Small.
+
+**Rejected.**
+- Dashboard JPGs in the ads: they cannot follow a brand pack.
+- New color tokens for brand: a pack re-values the existing roles, so names, tiers and the Figma mapping hold.
+- Regenerating NorthStar from seeds: the shipped set is hand-tuned and stays the reference pack.
+- A web reference for the showpiece: every direction takes its references from outside web design, named on the page and not shown.
+- The three-direction stop for the Easting identity: it is a prop for the swap, not a deliverable.
+
+**Test.** Measured on the live page: 14 contrast pairs per brand and theme. Easting passes 14 of 14 in Dark and Light after the generator moved 3 and 4 seeds. Shipped NorthStar passes 14 of 14 in Light and 13 of 14 in Dark: `interactive-primary` on `background-primary` is 2.95:1 against a 3:1 target (reported, not changed). No script errors; no horizontal scroll at 375, 768 or 1440; the brand and theme switches work from the keyboard with a visible focus ring. `node tools/check-all.mjs` was not run: no shipped file changed.
+
+**Design.** Found while building: themes hang off `:root`, so a second theme on part of a page needs every token written onto it (the scope helper does this); the tile sheen is heavy on pale tiles, so light packs set it to 5 percent; Besley draws its tabular zero light, so display numerals do not ask for tabular figures. Proposed tokens waiting for a yes: `--ns-font-display`, `--ns-type-display-weight`, `--ns-type-display-tracking`.
+
+**Ship.** Not committed, pushed or deployed. Lives in the `brand-module` worktree. Waiting on the direction pick.
+
 ## 2026-11-22 · Audit fixes (code side)
 
 **Define.** An audit measured the system against `design-rules.md` and against the live Figma variables. Values matched Figma, but the code broke some of its own rules and two lints had blind spots. This pass fixes what the rules already decide. Anything that needs a new token or a design choice is listed under Design and left alone.
@@ -224,3 +243,25 @@ Each entry: the problem, options rejected and why, what was tested, what shipped
 
 **Ship.** The online Figma check passes for the first time since the charts were added: 65 components, 66 spec tabs, no drift and no sync gaps.
 
+
+## 2026-12-18 · Brands: multi-brand packs built into the system
+
+**Define.** The owner asked for NorthStar to work as a multi-brand company template: the logo swaps easily, the color theme changes per business, and the structure (components, charts, dials, layouts) holds. He chose: build on the 2026-11-20 pack work, keep Easting and add one new invented brand, swap logo plus color plus display face, and mirror it in Figma as variable modes with an example page.
+
+**Build.** `js/brands.js` (packs, the OKLCH generator, the logo slot, `NS.brand.set`), `tools/brand-build.mjs` (writes `css/brands.css` and `tokens/brands.json`), on and off buttons on the Brands page, a turn-off button in the header only while a brand is on (`?brand=` and a remembered choice), a Foundations / Brands page, and the 24 dashboard layouts load the brand files and take `?brand=`. Pellory is the new invented brand (health benefits; raspberry, teal and periwinkle seeds; Red Hat Display; a two-part P mark). One new token: `--ns-font-display`, default `var(--ns-font-sans)`; the 19 weight-800 display rules now read it. Token count 289 to 290.
+
+**Rejected.**
+- Generating colors in the browser at run time: a static file can be linted, read by an agent page with one attribute, and synced to Figma from the same values.
+- Brand values for High Contrast: that theme exists for access and stays one set.
+- The three display tokens proposed on 2026-11-20 (face, weight, tracking): one token (the face) does the job; weight and tracking stay as shipped.
+- New color token names per brand: a pack re-values the existing roles.
+
+**Test.** `tools/brand-build.mjs`: 14 of 14 contrast pairs pass for Easting and Pellory in Dark and Light. `check-all`: token lint, style lint, token drift, component drift, behavior, accessibility, visual (no pixel change with no brand set), templates and parity pass. Counts fails on one line on purpose until publish: the case study on the live site says 289 tokens. Looked at in a browser: docs and a dashboard layout in each brand, no script errors.
+
+**Design.** Known limits: the home hero rays and a few dashboard page styles use palette colors directly, so they keep NorthStar blue or teal under another brand; docs copy still says NorthStar. The names Easting and Pellory were not checked against registered marks.
+
+**Ship.** Committed on branch `brand-module`. Not merged, pushed or deployed.
+
+**Changed the same day.** The owner said the brands must not be the main feature: NorthStar is the look, the others are extras to turn on and off. The always-visible header menu was removed (it also caused sideways scroll at 1280px).
+
+**Figma, 2026-12-18 (on the owner's request for a Figma example).** Semantic / Colors gained four modes: Easting Dark, Easting Light, Pellory Dark, Pellory Light (seven in all). 44 roles per mode hold the generated values from `tokens/brands.json` as raw colors; the other roles copy the Dark or Light value. New STRING variable `font/display` (scope font family, `var(--ns-font-display)`): Open Sans in the three system modes, Besley and Red Hat Display in the brand modes. New page Brands (after Foundations) with the Logo component set (Brand = NorthStar, Easting, Pellory; fills on `text/primary` and `logo/star`) and the board "Brands example": Campaign command and Status wall cloned in NorthStar Dark, Easting Light and Pellory Dark. In those clones the tiles' pinned Dark mode was cleared so they follow the row; the source frames on Dashboard layouts v2 were not touched. Later the same day: `tokens/figma-variables.json` was refreshed from the live file and `tools/token-drift.mjs` now compares the four brand modes with `css/brands.css` (642 values). It found `chart/track` and `chart/target` wrong in the two brand Light modes (copied Light values where the CSS follows `widget-track` and `text-primary`); both now alias those roles in Figma. `tokens/figma-components.json` needed no refresh: no control in the component map changed. Not done: component sets do not use `font/display` (only the example titles do); the color-block tile on `accent/teal` stays teal in every brand.

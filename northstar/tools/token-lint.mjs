@@ -6,7 +6,7 @@
      node tools/token-lint.mjs --baseline write the current counts to tools/token-lint-baseline.json
      node tools/token-lint.mjs --list     print every hit
 
-   Checks css/*.css except tokens.css:
+   Checks css/*.css except tokens.css and brands.css (generated brand values):
      hex        a color literal (#fff, #2858ff)
      space      padding, margin or gap in px (1px hairlines and 0 allowed)
      font-size  a font-size in px
@@ -27,7 +27,7 @@ for (const m of readFileSync(join(CSS, "tokens.css"), "utf8").matchAll(/--ns-spa
 const SPACE_PROP = /(?<![\w-])((?:padding|margin)(?:-(?:top|right|bottom|left|inline|block)(?:-(?:start|end))?)?|gap|row-gap|column-gap)\s*:\s*([^;}]+)/g;
 const swap = (val) => val.replace(/(^|[\s(,])(\d+)px\b/g, (all, pre, n) => (SCALE[n] && n !== "0" ? `${pre}var(--ns-space-${SCALE[n]})` : all));
 
-const files = readdirSync(CSS).filter((f) => f.endsWith(".css") && f !== "tokens.css");
+const files = readdirSync(CSS).filter((f) => f.endsWith(".css") && f !== "tokens.css" && f !== "brands.css");
 const counts = {}, hits = [];
 let fixed = 0;
 for (const f of files) {

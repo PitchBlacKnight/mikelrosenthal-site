@@ -87,6 +87,7 @@
 
   /* ---------- Typography ---------- */
   --ns-font-sans: "Open Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --ns-font-display: var(--ns-font-sans); /* display type (weight 800). A brand pack may set its own face; body text stays Open Sans. */
   --ns-font-ui: "Open Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --ns-font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
 

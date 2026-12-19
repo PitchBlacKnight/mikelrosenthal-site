@@ -1,8 +1,8 @@
 # NorthStar Design System v1.5.0
 
-> Machine-readable guide for AI coding and design agents. Generated 2026-11-23 from the live catalog by tools/agent-export.mjs; do not edit by hand. Site: https://mikelrosenthal.com/northstar/ · Figma file VZxmDNQiosTN6gqnvEQ65Z.
+> Machine-readable guide for AI coding and design agents. Generated 2026-12-19 from the live catalog by tools/agent-export.mjs; do not edit by hand. Site: https://mikelrosenthal.com/northstar/ · Figma file VZxmDNQiosTN6gqnvEQ65Z.
 
-NorthStar is a design language and development kit for dense, dark, data-heavy enterprise consoles: 65 components, 289 tokens, dark and light themes, comfortable and compact density. Markup is framework-free HTML with ns- classes; style comes only from CSS custom properties.
+NorthStar is a design language and development kit for dense, dark, data-heavy enterprise consoles: 65 components, 290 tokens, dark and light themes, comfortable and compact density. Markup is framework-free HTML with ns- classes; style comes only from CSS custom properties.
 
 ## Files
 
@@ -87,6 +87,7 @@ NorthStar is a design language and development kit for dense, dark, data-heavy e
 - **Elevation** (https://mikelrosenthal.com/northstar/#/foundations/elevation) Elevation clarifies hierarchy without overwhelming dense interfaces. Use the lowest level that communicates the relationship.
 - **Motion** (https://mikelrosenthal.com/northstar/#/foundations/motion) Motion communicates state change. Use fast durations for local feedback and slower ones only for large spatial transitions. Reduced-motion preferences are respected automatically.
 - **Iconography** (https://mikelrosenthal.com/northstar/#/foundations/iconography) 95 icons exported from the Figma Icons page: a 24px set, an 18px mini set, and a status set. Every icon uses currentColor, so it follows text and state tokens.
+- **Brands** (https://mikelrosenthal.com/northstar/#/foundations/brands) NorthStar is the system. Brands are optional extras: turn one on to see the same system as another company, with its logo, color theme and display typeface. Layout, spacing, components, charts and dials stay the same.
 - **Themes** (https://mikelrosenthal.com/northstar/#/foundations/themes) Dark is the default. Light is a full override layer on the same semantic roles, so components never change structure between modes.
 - **Token reference** (https://mikelrosenthal.com/northstar/#/foundations/tokens) Every NorthStar design token as a CSS custom property. Filter, click to copy, and see live values for the current theme.
 - **Logo** (https://mikelrosenthal.com/northstar/#/foundations/logo) The NorthStar DS logo is a wordmark with the mark standing in for the A: a chevron with a star on its tip. The mark also works on its own where space is short.
@@ -288,6 +289,7 @@ Use these roles in components. Values are the dark theme; light overrides are in
 
 | Token | Dark | Light |
 |---|---|---|
+| `--ns-font-display` | "Open Sans", system-ui, -apple-system, "Segoe UI", sans-serif | same |
 | `--ns-font-mono` | "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace | same |
 | `--ns-font-sans` | "Open Sans", system-ui, -apple-system, "Segoe UI", sans-serif | same |
 | `--ns-font-ui` | "Open Sans", system-ui, -apple-system, "Segoe UI", sans-serif | same |

@@ -175,7 +175,7 @@
   /* shell: rail + top bar. active = icon key. Returns {open, close} strings. */
   D.shell = ({ active = "grid", title, sub, right = "" }) => {
     const items = ["grid", "chart", "users", "globe", "bolt", "wallet", "pulse"]; if (!items.includes(active)) items[4] = active;
-    const rail = `<nav class="rail" aria-label="Primary"><div class="rail__logo">${D.logo}</div>${items.map((k) => `<a class="${k === active ? "on" : ""}">${D.icon(k)}</a>`).join("")}<span class="sp"></span><a>${D.icon("cog")}</a><div class="av">MR</div></nav>`;
+    const rail = `<nav class="rail" aria-label="Primary"><div class="rail__logo">${NS.logoSvg ? NS.logoSvg("", NS.LOGO.name) : ""}</div>${items.map((k) => `<a class="${k === active ? "on" : ""}">${D.icon(k)}</a>`).join("")}<span class="sp"></span><a>${D.icon("cog")}</a><div class="av">MR</div></nav>`;
     return { open: `${rail}<div class="main"><header class="top"><div><h1 class="top__ttl">${title}</h1><div class="top__sub">${sub}</div></div><span class="top__sp"></span>${right}</header>`, close: `</div>` };
   };
   D.seg = (items, on = 0) => `<div class="seg">${items.map((s, i) => `<b class="${i === on ? "on" : ""}">${s}</b>`).join("")}</div>`;

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* NorthStar token drift: compares the Figma variables snapshot (tokens/figma-variables.json) with
-   css/tokens.css, mode by mode. No npm dependencies, no network.
+   css/tokens.css and css/brands.css, mode by mode. No npm dependencies, no network.
 
      node tools/token-drift.mjs            report; exit 1 on any value that differs
      node tools/token-drift.mjs --all      also list Figma variables with no CSS token
@@ -38,6 +38,17 @@ const SCOPES = {
   Compact: [blocks[':root[data-density="compact"], [data-density="compact"]'] || {}, root],
   None: [reduced, root], /* prefers-reduced-motion sets durations to 0, which is the Figma None mode; Figma Reduced has no CSS twin */
 };
+/* Brand modes: "<Brand> Dark" and "<Brand> Light" in Figma are css/brands.css laid over the Dark or Light theme. */
+const brandsPath = join(ROOT, "tokens/brands.json");
+if (existsSync(brandsPath) && existsSync(join(ROOT, "css/brands.css"))) {
+  const bcss = readFileSync(join(ROOT, "css/brands.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, "");
+  const bblocks = {}; let bm; const bre = /([^{}]+)\{([^{}]*)\}/g;
+  while ((bm = bre.exec(bcss))) { const o = (bblocks[bm[1].trim()] = {}); for (const d of bm[2].split(";")) { const i = d.indexOf(":"); if (i > 0) o[d.slice(0, i).trim()] = d.slice(i + 1).trim(); } }
+  for (const [id, b] of Object.entries(JSON.parse(readFileSync(brandsPath, "utf8")))) {
+    SCOPES[`${b.name} Dark`] = [bblocks[`:root[data-brand="${id}"]:not([data-theme="light"]):not([data-theme="contrast"])`] || {}, root];
+    SCOPES[`${b.name} Light`] = [bblocks[`:root[data-brand="${id}"][data-theme="light"]`] || {}, blocks[':root[data-theme="light"]'] || {}, root];
+  }
+}
 const lookup = (name, scope, depth = 0) => {
   for (const b of scope) if (b[name] !== undefined) {
     const v = b[name], ref = v.match(/^var\((--[\w-]+)\)$/);

@@ -49,12 +49,24 @@
   };
   NS.groupIcon = (name) => ICON[name] ? `<svg class="side__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${ICON[name]}</svg>` : "";
 
+  /* ---------- brand ---------- */
+  const BRAND_KEY = "ns-brand";
+  const getBrand = () => params.get("brand") || (() => { try { return localStorage.getItem(BRAND_KEY); } catch (e) { return null; } })() || "northstar";
+  NS.setBrand = (id, persist = true) => {
+    const pack = NS.brand.set(id);
+    if (persist && !params.get("brand")) try { localStorage.setItem(BRAND_KEY, pack.id); } catch (e) {}
+    const a = document.querySelector(".hdr .brand");
+    if (a) { a.innerHTML = NS.logoSvg("brand__logo", "", true) + NS.wordmarkSvg("brand__word", "", true); a.setAttribute("aria-label", NS.LOGO.name + " home"); }
+    const off = document.getElementById("brand-off"); if (off) { off.textContent = pack.shipped ? "" : pack.name + " brand \u00d7"; off.setAttribute("aria-label", pack.shipped ? "" : `Turn off the ${pack.name} brand`); off.title = "Turn off this brand and go back to NorthStar"; }
+  };
+  NS.brand.set(getBrand());
+
   /* ---------- shell ---------- */
   document.getElementById("app").innerHTML = `
 <a class="skip" href="#main-content">Skip to content</a>
 <header class="hdr" role="banner">
   <button class="icon-btn hdr__menu" id="menu-btn" aria-label="Open navigation" aria-expanded="false" aria-controls="side">${NS.icon.menu}</button>
-  <a class="brand" href="#/" aria-label="NorthStar DS home">${NS.logoSvg("brand__logo", "", true)}${NS.wordmarkSvg("brand__word", "", true)}</a>
+  <a class="brand" href="#/" aria-label="${NS.LOGO.name} home">${NS.logoSvg("brand__logo", "", true)}${NS.wordmarkSvg("brand__word", "", true)}</a>
   <span class="ver">${NS.VERSION}</span>
   <nav class="hdr__nav" aria-label="Primary">${[["foundations", "Foundations"], ["components", "Components"], ["patterns/forms", "Patterns"], ["graphics", "Graphics"], ["floorplans", "Floorplans"], ["tools/live-builder", "Live tools"]].map(([p, l]) => `<a href="#/${p}" data-top="${p.split("/")[0]}">${l}</a>`).join("")}</nav>
   <span class="hdr__spacer"></span>
@@ -63,6 +75,7 @@
   <button class="ns-btn ns-btn--ghost ns-btn--sm hide-sm" id="density-btn" aria-pressed="false"></button>
   <button class="icon-btn" id="theme-btn"></button>
   <a class="icon-btn hide-sm" href="${NS.FIGMA}" target="_blank" rel="noopener" aria-label="Open Figma library" title="Figma library"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 24a4 4 0 0 0 4-4v-4H8a4 4 0 0 0 0 8Zm-4-12a4 4 0 0 1 4-4h4v8H8a4 4 0 0 1-4-4Zm0-8a4 4 0 0 1 4-4h4v8H8a4 4 0 0 1-4-4Zm8-4h4a4 4 0 0 1 0 8h-4V0Zm8 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg></a>
+  <button class="hdr__brand hide-sm" id="brand-off"></button>
   <a class="hdr__back hide-sm" href="../" title="Back to mikelrosenthal.com">← mikelrosenthal.com</a>
 </header>
 <div class="shell">
@@ -87,6 +100,8 @@
   menuBtn.onclick = () => { const o = side.classList.toggle("is-open"); menuBtn.setAttribute("aria-expanded", o); };
   document.addEventListener("click", (e) => { if (side.classList.contains("is-open") && !side.contains(e.target) && !menuBtn.contains(e.target)) closeSide(); });
 
+  document.getElementById("brand-off").onclick = () => { NS.setBrand("northstar"); render(true); };
+  NS.setBrand(NS.brand.current.id, false);
   document.getElementById("theme-btn").onclick = () => { const cur = root.dataset.theme || "dark"; NS.setTheme({ dark: "light", light: "contrast", contrast: "dark" }[cur]); render(true); };
   document.getElementById("density-btn").onclick = () => NS.setDensity(root.dataset.density === "compact" ? "comfortable" : "compact");
   NS.setDensity(getDensity(), false);
@@ -188,6 +203,7 @@
     if (a && a.getAttribute("href").includes("#", 2) && a.closest(".toc")) { e.preventDefault(); const id = a.dataset.id; document.getElementById(id)?.scrollIntoView({ behavior: "smooth" }); history.replaceState(null, "", a.getAttribute("href")); return; }
     if (e.target.closest("[data-open-search]")) { openSearch(); return; }
     if (e.target.closest("[data-drawer], [data-open-drawer]")) { NS.toggleDrawer(); return; }
+    const sb = e.target.closest("[data-set-brand]"); if (sb) { NS.setBrand(sb.dataset.setBrand); render(true); return; }
     const st = e.target.closest("[data-set-theme]"); if (st) { NS.setTheme(st.dataset.setTheme); render(true); return; }
     const v = e.target.closest("[data-vote]");
     if (v) { const box = v.closest("[data-fb]"); try { localStorage.setItem(box.dataset.fb, v.dataset.vote); } catch (e) {} box.querySelector(".grow").textContent = v.dataset.vote === "yes" ? "Thanks. Glad it helped." : "Thanks. Tell us what was missing in #northstar-design-system."; box.querySelectorAll("[data-vote]").forEach((b) => b.remove()); return; }
