@@ -75,7 +75,7 @@
 /* Gallery helpers (docs) */
 .wgal { display: flex; flex-wrap: wrap; gap: var(--ns-space-5); align-items: flex-start; }
 .wgal figure { margin: 0; display: grid; gap: var(--ns-space-3); max-width: 100%; }
-.wgal figcaption { font: 400 var(--ns-type-chart-size)/1.3 var(--ns-font-mono); color: var(--ns-text-tertiary); max-width: 290px; }
+.wgal figcaption { font: 400 var(--ns-type-body3-size)/1.4 var(--ns-font-sans); color: var(--ns-text-tertiary); max-width: 290px; }
 .wgal figcaption b { color: var(--ns-text-secondary); font-weight: 600; }
 .wstage { border: 1px solid var(--ns-border-subtle); border-radius: var(--ns-radius-lg); padding: var(--ns-space-8); margin: 0 0 var(--ns-space-7); background: var(--ns-background-primary); overflow-x: auto; }
 .whero { position: relative; border-radius: var(--ns-radius-xl); overflow: hidden; padding: var(--ns-space-11) var(--ns-space-9) var(--ns-space-9); margin: 0 0 var(--ns-space-9); background: var(--ns-widget-bg); color: var(--ns-text-primary); }

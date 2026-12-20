@@ -1,6 +1,6 @@
 # NorthStar Design System v1.5.0
 
-> Machine-readable guide for AI coding and design agents. Generated 2026-12-19 from the live catalog by tools/agent-export.mjs; do not edit by hand. Site: https://mikelrosenthal.com/northstar/ · Figma file VZxmDNQiosTN6gqnvEQ65Z.
+> Machine-readable guide for AI coding and design agents. Generated 2026-12-20 from the live catalog by tools/agent-export.mjs; do not edit by hand. Site: https://mikelrosenthal.com/northstar/ · Figma file VZxmDNQiosTN6gqnvEQ65Z.
 
 NorthStar is a design language and development kit for dense, dark, data-heavy enterprise consoles: 65 components, 290 tokens, dark and light themes, comfortable and compact density. Markup is framework-free HTML with ns- classes; style comes only from CSS custom properties.
 
@@ -89,7 +89,7 @@ NorthStar is a design language and development kit for dense, dark, data-heavy e
 - **Iconography** (https://mikelrosenthal.com/northstar/#/foundations/iconography) 95 icons exported from the Figma Icons page: a 24px set, an 18px mini set, and a status set. Every icon uses currentColor, so it follows text and state tokens.
 - **Brands** (https://mikelrosenthal.com/northstar/#/foundations/brands) NorthStar is the system. Brands are optional extras: turn one on to see the same system as another company, with its logo, color theme and display typeface. Layout, spacing, components, charts and dials stay the same.
 - **Themes** (https://mikelrosenthal.com/northstar/#/foundations/themes) Dark is the default. Light is a full override layer on the same semantic roles, so components never change structure between modes.
-- **Token reference** (https://mikelrosenthal.com/northstar/#/foundations/tokens) Every NorthStar design token as a CSS custom property. Filter, click to copy, and see live values for the current theme.
+- **Token reference** (https://mikelrosenthal.com/northstar/#/foundations/tokens) Start with the 20 roles. They cover surfaces, text, lines, action and status, and they are the only color tokens a product screen should need. Everything else sits one tab away.
 - **Logo** (https://mikelrosenthal.com/northstar/#/foundations/logo) The NorthStar DS logo is a wordmark with the mark standing in for the A: a chevron with a star on its tip. The mark also works on its own where space is short.
 - **Content and voice** (https://mikelrosenthal.com/northstar/#/foundations/content-voice) How NorthStar writes labels, errors, empty states and generated text. Apply these rules to anything a product or this site shows.
 
@@ -120,6 +120,10 @@ One token per task. Pick from this table before searching the full list below. C
 | Primary action, selection indicator | `--ns-interactive-primary` |
 | Link and accent text | `--ns-text-link` |
 | Focus ring | `--ns-focus-ring` |
+
+## Token tiers
+
+Every token in tokens.json carries a tier. Use role tokens first: `--ns-background-elevated`, `--ns-background-primary`, `--ns-background-secondary`, `--ns-background-selected`, `--ns-background-surface`, `--ns-border-default`, `--ns-border-strong`, `--ns-border-subtle`, `--ns-focus-ring`, `--ns-interactive-primary`, `--ns-status-error`, `--ns-status-info`, `--ns-status-success`, `--ns-status-warning`, `--ns-text-accent`, `--ns-text-disabled`, `--ns-text-on-color`, `--ns-text-primary`, `--ns-text-secondary`, `--ns-text-tertiary`. state tokens follow from a role. scale, chart and component tokens are for their own job. experimental tokens are not finished. primitive tokens are raw values and the evaluator rejects them in markup.
 
 ## Deprecated for new work
 

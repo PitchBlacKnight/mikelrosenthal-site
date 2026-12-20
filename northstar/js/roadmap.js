@@ -9,11 +9,11 @@
       ["tk-layer", "Layering tokens: layer-01/02/03, layer-hover, layer-selected, layer-accent", "P1", "partial"],
       ["tk-field", "Field tokens per layer: field-01/02/03, border-subtle and border-strong per layer", "P1", "partial"],
       ["tk-themes", "Four theme modes instead of two: Light, Light alt, Dark, Dark high contrast", "P1", "partial"],
-      ["tk-component", "Component token tier (button-primary-bg etc.) between semantic and component CSS", "P1", ""],
+      ["tk-component", "Component token tier (button-primary-bg etc.) between semantic and component CSS. Declined on purpose: components use private hooks fed by semantic roles", "P1", "declined"],
       ["tk-ramps", "Full 10-step ramps for every hue (10-100), not single 500 values", "P1", "partial"],
       ["tk-density", "Density modes: compact / default / comfortable as a variable mode", "P2", ""],
       ["tk-type-sets", "Productive vs expressive type sets, fluid heading sizes", "P2", ""],
-      ["tk-export", "Token export pipeline: Figma Variables to CSS / JSON (Tokens Studio or Tokens Out)", "P1", ""],
+      ["tk-export", "Token export pipeline: Figma Variables to CSS / JSON. Unfinished: today tokens go from code to Figma by hand, and a drift check compares the two", "P1", ""],
       ["tk-names", "One naming grammar documented: category-role-variant-state, used in Figma and code", "P1", "partial"],
     ]},
     { phase: "Phase 2: Missing components", why: "NorthStar documents " + NS.COMPONENTS.length + " components. The items below are the gaps in the set.", items: [
@@ -35,7 +35,7 @@
       ["c-textarea", "Text area and password input", "P1", "partial"],
       ["c-timepicker", "Time picker", "P3", ""],
       ["c-fluid", "Fluid form inputs (label-inside variant for dense forms)", "P3", ""],
-      ["c-layout", "Layout primitives: Grid, Stack, Layer components", "P2", ""],
+      ["c-layout", "Layout primitives: Stack, Cluster, Split and Columns ship as classes. Grid and Layer do not", "P2", "partial"],
     ]},
     { phase: "Phase 3: AI layer", why: "AI features need labels, citations and review states. These items cover them.", items: [
       ["ai-label", "AI label component: marks AI-generated content, opens an explainability popover", "P1", ""],
@@ -44,8 +44,8 @@
       ["ai-patterns", "AI patterns page: disclosure, human review, confidence, undo, error and refusal states", "P1", ""],
       ["ai-mcp", "Figma MCP readiness: every component has a description, clean layer names, no detached styles", "P1", ""],
       ["ai-codeconnect", "Code Connect mapping for every Figma component", "P1", ""],
-      ["ai-agentdocs", "Machine-readable docs: llms.txt and a DESIGN.md that agents read before generating UI", "P2", ""],
-      ["ai-generator", "AI generator constrained to NorthStar components and tokens only", "P2", "partial"],
+      ["ai-agentdocs", "Machine-readable docs: llms.txt, an agent guide, and tokens and components as JSON", "P2", "done"],
+      ["ai-generator", "AI generator constrained to NorthStar components and tokens only, with an evaluator that rejects output that breaks the rules", "P2", "partial"],
     ]},
     { phase: "Phase 4: Documentation depth", why: "Every component page answers the same questions.", items: [
       ["d-tabs", "Usage / Style / Code / Accessibility tabs on every component", "P1", "done"],
@@ -74,8 +74,8 @@
       ["e-package", "Published package (npm) with semantic versioning", "P1", ""],
       ["e-react", "React components matching the CSS classes", "P1", "partial"],
       ["e-storybook", "Storybook with every state, linked from each component page", "P2", ""],
-      ["e-tests", "Visual regression and automated a11y tests (axe) in CI", "P2", ""],
-      ["e-lint", "Lint rule: no raw hex or px outside tokens", "P2", ""],
+      ["e-tests", "Visual regression and automated accessibility checks. Run on every commit on this machine. Not yet in CI", "P2", "partial"],
+      ["e-lint", "Lint rule: no raw hex or px outside tokens. Runs on component styles. The docs site stylesheet is not yet covered", "P2", "partial"],
       ["e-deprecation", "Deprecation and migration policy with codemods", "P2", "partial"],
       ["e-contrib", "Contribution flow: proposal, review, build, release, with templates", "P1", "partial"],
       ["e-metrics", "Adoption metrics: Figma library analytics + code usage scan", "P3", ""],
@@ -90,9 +90,9 @@
   NS.PAGES["community/carbon-parity"] = {
     title: "Carbon parity checklist",
     lede: "What NorthStar still adds or improves for enterprise products. Work top to bottom: tokens first, then components, AI, docs, patterns, and engineering.",
-    body: () => `${notice("info", "How to read this", "P1 is needed for enterprise parity. P2 closes the gap. P3 is polish. Items marked Partial exist but are not finished. Your checks are saved in this browser.")}
+    body: () => `${notice("info", "How to read this", "P1 is needed for enterprise parity. P2 closes the gap. P3 is polish. Every item carries its state: Done, Partial (exists but is not finished), Not started, or Not planned. Your checks are saved in this browser.")}
 <p id="rm-score" style="color:var(--ns-text-tertiary)"></p>
-${NS.ROADMAP.map((g) => `${h2(g.phase)}<p>${g.why}</p><div class="ns" style="display:grid;gap:10px">${g.items.map(([id, t, p, s]) => `<label class="ns-check"><input type="checkbox" data-rm="${id}" data-p="${p}" data-default="${s === "done" ? 1 : 0}"/> <span class="ns-tag ns-tag--${pr[p]}">${p}</span>${s === "partial" ? ' <span class="ns-tag ns-tag--blue">Partial</span>' : ""} ${t}</label>`).join("")}</div>`).join("")}`,
+${NS.ROADMAP.map((g) => `${h2(g.phase)}<p>${g.why}</p><div class="ns" style="display:grid;gap:10px">${g.items.map(([id, t, p, s]) => `<label class="ns-check"><input type="checkbox" data-rm="${id}" data-p="${p}" data-default="${s === "done" ? 1 : 0}"/> <span class="ns-tag ns-tag--${pr[p]}">${p}</span>${s === "partial" ? ' <span class="ns-tag ns-tag--blue">Partial</span>' : s === "done" ? ' <span class="ns-tag ns-tag--green">Done</span>' : s === "declined" ? ' <span class="ns-tag">Not planned</span>' : ' <span class="ns-tag">Not started</span>'} ${t}</label>`).join("")}</div>`).join("")}`,
     init: () => {
       let saved = null; try { saved = JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) {}
       const boxes = [...document.querySelectorAll("[data-rm]")];

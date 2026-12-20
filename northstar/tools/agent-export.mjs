@@ -144,6 +144,7 @@ list("Foundations", data.foundations);
 md.push("## Which token to use", "", "One token per task. Pick from this table before searching the full list below. Check the Deprecated list before using any token that is not here.", "", "| Task | Token |", "|---|---|");
 WHICH.forEach(([task, tok]) => md.push(`| ${task} | ${tok.replace(/--ns-[a-z0-9-]+/g, (m) => "`" + m + "`")} |`));
 md.push("");
+md.push("## Token tiers", "", "Every token in tokens.json carries a tier. Use role tokens first: " + data.tokens.filter((t) => t.tier === "role").map((t) => "`" + t.name + "`").join(", ") + ". state tokens follow from a role. scale, chart and component tokens are for their own job. experimental tokens are not finished. primitive tokens are raw values and the evaluator rejects them in markup.", "");
 md.push("## Deprecated for new work", "", "These tokens still work and are not removed. Do not use them in new markup; use the replacement. Each entry also carries deprecated and use in tokens.json.", "", "| Deprecated | Use instead | Why |", "|---|---|---|");
 Object.entries(DEPRECATED).forEach(([k, [u, why]]) => md.push(`| \`${k}\` | \`${u}\` | ${why} |`));
 md.push("");
@@ -222,7 +223,7 @@ const files = {
   "agent/northstar.md": markdown + "\n",
   "agent/components.json": JSON.stringify({ version: data.version, generated: data.generated, site: SITE, note: "html is the shipped implementation. reactKit, where present, is real code from the NorthStar React kit (dashboards/app/src/kit, copy-in, typechecked); react without reactKit is an illustrative shape only", components: data.components }, null, 1) + "\n",
   ...compFiles, ...patternFiles,
-  "agent/tokens.json": JSON.stringify({ version: data.version, generated: data.generated, note: "dark is the default theme; light lists only the values that change", tokens: data.tokens }, null, 1) + "\n",
+  "agent/tokens.json": JSON.stringify({ version: data.version, generated: data.generated, note: "dark is the default theme; light lists only the values that change. tier says how to use a token: role (pick from these first), state, scale, chart, component, experimental, primitive (never in product markup)", tokens: data.tokens }, null, 1) + "\n",
 };
 const stale = [];
 for (const dir of ["agent/components", "agent/patterns"]) { const d = join(ROOT, dir); if (!existsSync(d)) continue; for (const f of readdirSync(d)) if (f.endsWith(".md") && !files[`${dir}/${f}`]) { if (check) stale.push(`${dir}/${f} (orphan)`); else { unlinkSync(join(d, f)); console.log(`removed ${dir}/${f}`); } } }

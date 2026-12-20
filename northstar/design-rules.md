@@ -16,6 +16,7 @@ The main rules file. Read it first. Code is the source of truth; Figma is synced
 - A pack re-values existing semantic roles for Dark and Light, plus the brand hues of the palette (blue, teal, purple and their near shades, and navy-900), because docs chrome and color-block tiles use those directly. Status hues and the neutral ramps never change. It adds no token names. High Contrast and the status colors are the same for every brand.
 - NorthStar is the system; brands are optional extras, off by default. Turn one on with `data-brand="<id>"` on `<html>` and off by removing it. Draw the logo only with `NS.logoSvg` and `NS.wordmarkSvg`, which follow the brand.
 - Display type (weight 800) uses `--ns-font-display`. A pack may set it; body text stays Open Sans in every brand.
+- Where the display face applies under a brand: the home hero, page titles, section headings (h2) in the docs, large numerals and the footer name. Component titles (card, modal, page head) and h3 and below stay Open Sans in every brand, so a brand never changes how a component reads.
 - Layout, spacing, radius, components and chart structure never change per brand.
 - In Figma a brand is a mode pair in Semantic / Colors (`<Brand> Dark`, `<Brand> Light`) plus a variant of the Logo set. `tools/token-drift.mjs` compares those modes with `css/brands.css`, so after changing a pack: rebuild, update the Figma modes, refresh the snapshot.
 

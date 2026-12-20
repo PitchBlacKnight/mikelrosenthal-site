@@ -53,7 +53,7 @@ Example (Pattern / Breadcrumb Navigation):
 
 Example (Pattern / Field Group):
 ```html
-<div style="display:flex;gap:16px;flex-wrap:wrap;align-items:end"><div class="ns-field" style="width:260px"><label class="ns-label">Default endpoint value</label><input class="ns-input ns-input--md" value="https://api.northstar.dev"></div><div class="ns-field"><span class="ns-label">Routing target</span><div class="ns-dd" data-dd=""><button class="ns-dd__trigger" aria-haspopup="listbox" aria-expanded="false">us-east-1<span class="caret"></span></button><ul class="ns-dd__menu" role="listbox"><li><button class="ns-dd__item" role="option" aria-selected="true">us-east-1</button></li><li><button class="ns-dd__item" role="option">eu-west-1</button></li></ul></div></div></div>
+<div style="display:flex;gap:16px;flex-wrap:wrap;align-items:end"><div class="ns-field" style="width:260px"><label class="ns-label">Default endpoint value</label><input class="ns-input ns-input--md" aria-label="Default endpoint value" value="https://api.northstar.dev"></div><div class="ns-field"><span class="ns-label">Routing target</span><div class="ns-dd" data-dd=""><button class="ns-dd__trigger" aria-haspopup="listbox" aria-expanded="false">us-east-1<span class="caret"></span></button><ul class="ns-dd__menu" role="listbox"><li><button class="ns-dd__item" role="option" aria-selected="true">us-east-1</button></li><li><button class="ns-dd__item" role="option">eu-west-1</button></li></ul></div></div></div>
 ```
 
 **Skeleton**

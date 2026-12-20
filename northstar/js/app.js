@@ -31,7 +31,18 @@
   };
 
   /* ---------- flat page order for prev/next + search ---------- */
-  const FLAT = NS.NAV.flatMap((g) => g.items.map(([path, label, tag]) => ({ path, label, tag, group: g.group })));
+  /* Five layers. The nav reads tokens, base components, patterns, sections, layouts, in that order.
+     Group keys stay as they were (other files look groups up by key); only the label shown changes.
+     Floorplans and dashboard layouts are one layer, so they share one group. */
+  (() => {
+    const find = (n) => NS.NAV.find((x) => x.group === n);
+    const fp = find("Floorplans"), dl = find("Dashboard layouts");
+    if (fp && dl) { fp.items[0][1] = "Floorplans"; dl.items[0][1] = "Dashboards"; fp.items.push(...dl.items); NS.NAV.splice(NS.NAV.indexOf(dl), 1); }
+    const label = { Foundations: "1. Tokens", Components: "2. Base components", Patterns: "3. Patterns", "Graphics framework": "4. Sections", Floorplans: "5. Layouts", Community: "Governance" };
+    const co = find("Community"); if (co) co.items.sort((x, y) => (y[0] === "community/governance") - (x[0] === "community/governance"));
+    NS.NAV.forEach((x) => (x.label = label[x.group] || x.group));
+  })();
+  const FLAT = NS.NAV.flatMap((g) => g.items.map(([path, label, tag]) => ({ path, label, tag, group: g.group, glabel: g.label })));
 
   /* ---------- section icons: 24px stroke icons, one per nav group ---------- */
   const ICON = {
@@ -69,7 +80,7 @@
   <button class="icon-btn hdr__menu" id="menu-btn" aria-label="Open navigation" aria-expanded="false" aria-controls="side">${NS.icon.menu}</button>
   <a class="brand" href="#/" aria-label="${NS.LOGO.name} home">${NS.logoSvg("brand__logo", "", true)}${NS.wordmarkSvg("brand__word", "", true)}</a>
   <span class="ver">${NS.VERSION}</span>
-  <nav class="hdr__nav" aria-label="Primary">${[["foundations", "Foundations"], ["components", "Components"], ["patterns/forms", "Patterns"], ["graphics", "Graphics"], ["floorplans", "Floorplans"], ["tools/live-builder", "Live tools"]].map(([p, l]) => `<a href="#/${p}" data-top="${p.split("/")[0]}">${l}</a>`).join("")}</nav>
+  <nav class="hdr__nav" aria-label="Primary">${[["foundations", "Tokens"], ["components", "Components"], ["patterns/forms", "Patterns"], ["graphics", "Sections"], ["floorplans", "Layouts"], ["community/governance", "Governance"]].map(([p, l]) => `<a href="#/${p}" data-top="${p.split("/")[0]}">${l}</a>`).join("")}</nav>
   <span class="hdr__spacer"></span>
   <button class="hdr__search" data-open-search aria-label="Search documentation">${NS.icon.search}<span class="label">Search docs...</span><kbd>⌘K</kbd></button>
   <button class="icon-btn" data-drawer aria-label="Open token editor" title="Token editor">${NS.icon.sliders}</button>
@@ -80,7 +91,7 @@
   <a class="hdr__back hide-sm" href="../" title="Back to mikelrosenthal.com">← mikelrosenthal.com</a>
 </header>
 <div class="shell">
-  <nav class="side" id="side" aria-label="Documentation">${NS.NAV.map((g, gi) => `<div class="side__group" data-g="${gi}"><button class="side__head" aria-expanded="true"><span class="side__title">${NS.groupIcon(g.group)}${g.group}</span></button><ul class="side__list">${g.items.map(([p, l, tag]) => `<li><a href="#/${p}" data-path="${p}">${l}${tag ? `<span class="ns ns-tag ns-tag--sm ${tag === "New" ? "ns-tag--teal" : tag === "AI" ? "ns-tag--purple" : tag === "Live" ? "ns-tag--green" : "ns-tag--blue"}">${tag}</span>` : ""}</a></li>`).join("")}</ul></div>`).join("")}</nav>
+  <nav class="side" id="side" aria-label="Documentation">${NS.NAV.map((g, gi) => `<div class="side__group" data-g="${gi}"><button class="side__head" aria-expanded="true"><span class="side__title">${NS.groupIcon(g.group)}${g.label}</span></button><ul class="side__list">${g.items.map(([p, l, tag]) => `<li><a href="#/${p}" data-path="${p}">${l}${tag ? `<span class="ns ns-tag ns-tag--sm ${tag === "New" ? "ns-tag--teal" : tag === "AI" ? "ns-tag--purple" : tag === "Live" ? "ns-tag--green" : "ns-tag--blue"}">${tag}</span>` : ""}</a></li>`).join("")}</ul></div>`).join("")}</nav>
   <div class="main" id="main"><main class="content" id="main-content" tabindex="-1"></main><aside class="toc" id="toc" aria-label="On this page"></aside></div>
 </div>
 <div class="palette" id="palette" role="dialog" aria-modal="true" aria-label="Search"><div class="palette__box"><div class="palette__in">${NS.icon.search}<input id="pal-q" placeholder="Search pages, components, sections, tokens" aria-label="Search" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="pal-list"/><kbd>esc</kbd></div><ul class="palette__list" id="pal-list" role="listbox"></ul><div class="palette__foot"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate</span><span><kbd>↵</kbd> open</span><span><kbd>/</kbd> or <kbd>⌘K</kbd> search</span></div></div></div>`;
@@ -145,7 +156,7 @@
     const fbKey = "ns-fb-" + path;
     let fb = null; try { fb = localStorage.getItem(fbKey); } catch (e) {}
     const feedback = `<div class="feedback ns" data-fb="${fbKey}"><span class="grow">${fb ? "Thanks for the feedback." : "Was this page helpful?"}</span>${fb ? "" : '<button class="ns-btn ns-btn--sm ns-btn--tertiary" data-vote="yes">Yes</button><button class="ns-btn ns-btn--sm ns-btn--tertiary" data-vote="no">No</button>'}<a class="ns-btn ns-btn--sm ns-btn--ghost" href="#/community/contributing">Suggest an edit</a></div>`;
-    const footer = `<footer class="ftr"><div><h4>NORTHSTAR DESIGN SYSTEM</h4><p>An enterprise-grade UI architecture crafted for secure, high-density telemetry dashboards, command panels, and distributed cloud systems.</p></div><div><h5>Resources</h5><ul><li><a href="${NS.FIGMA}" target="_blank" rel="noopener">Figma library</a></li><li><a href="#/getting-started/developers">Developer guide</a></li><li><a href="#/foundations/tokens">Token reference</a></li></ul></div><div><h5>Community</h5><ul><li><a href="#/community/support">Slack channel</a></li><li><a href="#/community/contributing">Contribution guide</a></li><li><a href="#/community/governance">Security board</a></li></ul></div><p class="legal">© 2026 NorthStar Enterprise Solutions. Code licensed under Apache 2.0. Documentation licensed under CC BY 4.0.</p></footer>`;
+    const footer = `<footer class="ftr"><div><p class="ftr__name">NORTHSTAR DESIGN SYSTEM</p><p>An enterprise-grade UI architecture crafted for secure, high-density telemetry dashboards, command panels, and distributed cloud systems.</p></div><div><p class="ftr__h">Resources</p><ul><li><a href="${NS.FIGMA}" target="_blank" rel="noopener">Figma library</a></li><li><a href="#/getting-started/developers">Developer guide</a></li><li><a href="#/foundations/tokens">Token reference</a></li></ul></div><div><p class="ftr__h">Community</p><ul><li><a href="#/community/support">Slack channel</a></li><li><a href="#/community/contributing">Contribution guide</a></li><li><a href="#/community/governance">Security board</a></li></ul></div><p class="legal">© 2026 NorthStar Enterprise Solutions. Code licensed under Apache 2.0. Documentation licensed under CC BY 4.0.</p></footer>`;
 
     document.body.classList.toggle("is-home", !!page.home);
     // Side rays live behind every page, created once; secondary pages dim them in CSS.
@@ -215,7 +226,7 @@
   let INDEX = null, sel = 0, results = [];
   function buildIndex() {
     const idx = [];
-    FLAT.forEach((f) => idx.push({ title: f.label, sub: f.group, href: "#/" + f.path, kind: f.group === "Components" && f.path !== "components" ? "Component" : "Page" }));
+    FLAT.forEach((f) => idx.push({ title: f.label, sub: f.glabel, href: "#/" + f.path, kind: f.group === "Components" && f.path !== "components" ? "Component" : "Page" }));
     NS.COMPONENTS.forEach((c) => { ["style", "code", "accessibility"].forEach((t) => idx.push({ title: `${c.name}: ${t}`, sub: c.desc, href: `#/components/${c.id}/${t}`, kind: "Tab", weak: true })); });
     Object.entries(NS.PAGES).forEach(([p, pg]) => { try { const tmp = document.createElement("div"); tmp.innerHTML = pg.body(); tmp.querySelectorAll("h2[id]").forEach((h) => idx.push({ title: h.childNodes[0].textContent, sub: pg.title, href: `#/${p}#${h.id}`, kind: "Section", weak: true })); } catch (e) {} });
     NS.allTokens().forEach((t) => idx.push({ title: t, sub: NS.tokenValue(t), copy: `var(${t})`, kind: "Token", weak: true }));

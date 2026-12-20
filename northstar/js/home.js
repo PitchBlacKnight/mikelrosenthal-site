@@ -55,7 +55,7 @@
     ${T(sp(4), "blue", "flag", "I lead a team", "Roll it out", "Adoption steps, governance and contribution rules.", "#/getting-started/adoption")}
     ${T(sp(3), "teal", "palette", "Foundations", "Color, type, space", "Radius, elevation, motion, icons and themes.", "#/foundations",
       `<div class="hm-sw" aria-hidden="true">${["blue-500", "teal-500", "purple-500", "navy-900", "yellow-500"].map((v, i) => `<i style="background:var(--ns-${v});--i:${i}"></i>`).join("")}</div>`)}
-    ${T(sp(3), "gray", "token", "Token reference", "Every variable", "Searchable, one click to copy.", "#/foundations/tokens", "", { num: 'data-count="tokens"' })}
+    ${T(sp(3), "gray", "token", "Token reference", "Roles first", "The short list to pick from. Every other variable is one tab away.", "#/foundations/tokens", "", { num: `data-to="${NS.TOKEN_ROLES.length}"` })}
     ${T(sp(3), "blue", "layers", "Patterns", "Forms to errors", "Dialogs, tables, empty states and workflows.", "#/patterns/forms", "", { num: `data-to="${patternCount()}"` })}
     ${T(sp(3), "yellow", "layout", "Floorplans", "Page templates", "Dashboard, list, detail, wizard, approvals and two learning boards.", "#/floorplans", "", { num: `data-to="${floorCount()}"` })}
     ${T(sp(3), "green", "chart", "Graphics", widgetCount() + " dashboard widgets", "", "#/graphics", `<div class="hm-bars" aria-hidden="true">${[40, 70, 55, 90, 65, 82].map((h, i) => `<i style="--h:${h}%;--i:${i}"></i>`).join("")}</div>`)}
@@ -97,7 +97,7 @@
  </div>
  <div class="hm-film-bg" data-film-frame><video class="hm-film__video" data-film poster="assets/film/poster.jpg" src="assets/film/northstar-assembly.mp4" muted loop playsinline preload="metadata" aria-label="NorthStar film: the design system in 48 seconds"></video><div class="hm-film__ctl"><button type="button" class="hm-film__btn" data-film-toggle aria-pressed="false">Pause film</button></div></div>
   <div class="hm-stats hm-in" style="--d:5">
-    <div>${ic("token", 18)}<b data-count="tokens">0</b><span>Tokens</span></div>
+    <div>${ic("token", 18)}<b data-to="${NS.TOKEN_ROLES.length}">0</b><span>Token roles</span></div>
     <div>${ic("grid", 18)}<b data-to="${comps}">0</b><span>Components</span></div>
     <div>${ic("layers", 18)}<b data-to="${patternCount()}">0</b><span>Patterns</span></div>
     <div>${ic("layout", 18)}<b data-to="${dashCount()}">0</b><span>Dashboards</span></div>

@@ -1,6 +1,4 @@
 [
- "floorplan wizard (dark) | name | input.ns-input has no accessible name",
- "floorplan wizard (light) | name | input.ns-input has no accessible name",
  "layout annotated-briefing (light) | contrast | 1.32:1 (needs 4.5) \"OCT 15\" rgb(1, 241, 227) on rgb(245,245,255)",
  "layout annotated-briefing (light) | contrast | 1.32:1 (needs 4.5) \"OCT 17\" rgb(1, 241, 227) on rgb(245,245,255)",
  "layout board-report (dark) | contrast | 1.00:1 (needs 4.5) \"Cash runway 31 months\" rgb(255, 255, 255) on rgb(255,255,255)",

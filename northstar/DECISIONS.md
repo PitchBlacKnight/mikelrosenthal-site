@@ -1,5 +1,14 @@
 # NorthStar decision log
 
+## 2026-12-20 · Branch ahold-interview: audit against the five-layer method
+
+- **Define.** Tokens carry a tier (role, state, scale, chart, component, experimental, primitive). 20 roles are the everyday list. No token was renamed, removed or re-valued.
+- **Build.** The nav reads in five layers: Tokens, Base components, Patterns, Sections, Layouts. Floorplans and dashboards share the Layouts group. Section families are named by purpose ("Circle charts" is now "Progress to goal"). Routes did not change.
+- **Test.** Doc labels moved up from 10 and 11px. Footer and agent guide headings no longer skip a level. Five demo inputs got an accessible name.
+- **Design.** With a brand on, doc section headings use the brand display face at weight 800. Component titles stay Open Sans in every brand. Figma component sets still do not use `font/display` (not done on this branch).
+- **Ship.** Not shipped. This branch is not merged and not published. The roadmap page now shows a state on every item, and Figma-to-code token export is labeled unfinished.
+
+
 Each entry: the problem, options rejected and why, what was tested, what shipped. Labels: Define, Build, Test, Design, Ship.
 
 ## 2026-11-12 · Agent-readiness cleanup of the Figma file

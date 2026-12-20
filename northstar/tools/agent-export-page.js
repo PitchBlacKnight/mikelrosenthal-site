@@ -64,7 +64,7 @@
   de.dataset.theme = "dark"; const dark = readTokens();
   de.dataset.theme = "light"; const light = readTokens();
   if (prevTheme) de.dataset.theme = prevTheme; else delete de.dataset.theme;
-  const tokens = Object.keys(dark).sort().map((name) => ({ name, dark: dark[name], light: light[name] === dark[name] ? undefined : light[name] }));
+  const tokens = Object.keys(dark).sort().map((name) => ({ name, tier: NS.tokenTier(name), dark: dark[name], light: light[name] === dark[name] ? undefined : light[name] }));
 
   const out = {
     version: NS.VERSION, generated: new Date().toISOString().slice(0, 10),
